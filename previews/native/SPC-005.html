@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.spec{max-width:920px;margin:0 auto}
+.spec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+.spec-code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;font-weight:600;color:#E01E23;background:#FDF2F2;padding:3px 8px;border-radius:4px;letter-spacing:.3px}
+.spec-name{font-family:Manrope,sans-serif;font-weight:700;font-size:15px;color:#121212}
+.spec-desc{font-family:Manrope,sans-serif;font-weight:400;font-size:13px;color:#5A5A60;margin-bottom:24px}
+.spec-stage{background:#FFFFFF;border:1px solid #E7E7EC;border-radius:16px;padding:40px;box-shadow:0 1px 2px rgba(18,18,18,.05)}
+.spec-meta{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+.spec-chip{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;font-weight:600;color:#5A5A60;background:#FAFAFA;border:1px solid #E7E7EC;padding:5px 10px;border-radius:999px}
+.spec-chip b{color:#121212}
+.mlabel{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;font-weight:700;color:#E01E23}
+.block{background:#121212;border-radius:6px}
+.gblock{background:#FFFFFF;border:1px solid #E7E7EC;border-radius:6px}
+.ruler{display:flex;align-items:center;gap:0;max-width:100%}
+.ruler .block{flex:1 1 60px;min-width:0;max-width:120px}
+@media (max-width:560px){body{padding:16px}.spec-stage{padding:24px}}
+</style></head>
+<body>
+<div class="spec">
+  <div class="spec-head"><span class="spec-code">SPC-005</span><span class="spec-name">Medium</span></div>
+  <div class="spec-desc">24px — section row gap, card margin</div>
+  <div class="spec-stage"><div class="ruler">
+  <div class="block" style="width:120px;height:90px"></div>
+  <div style="flex:0 0 auto;width:24px;height:90px;background:repeating-linear-gradient(45deg,#FDF2F2,#FDF2F2 5px,#fff 5px,#fff 10px);border-top:1px solid #E01E23;border-bottom:1px solid #E01E23;display:flex;align-items:center;justify-content:center">
+    <span class="mlabel" style="white-space:nowrap;background:#fff;padding:1px 4px">24px</span>
+  </div>
+  <div class="block" style="width:120px;height:90px"></div>
+</div></div>
+  <div class="spec-meta"><span class="spec-chip">value <b>24px</b></span><span class="spec-chip">row gap</span><span class="spec-chip">card margin</span></div>
+</div>
+</body></html>

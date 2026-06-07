@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{min-height:100vh;display:flex;align-items:center;justify-content:center}
+.sec{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;max-width:920px;width:100%}
+.visual{height:320px;border-radius:16px;background:linear-gradient(150deg,#121212,#E01E23);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(18,18,18,.15)}
+.visual svg{width:90px;height:90px;stroke:#fff;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#E01E23}
+.content h2{font-size:32px;font-weight:800;letter-spacing:-.7px;margin:10px 0 14px}
+.content p{font-size:15px;color:#5A5A60;margin-bottom:18px}
+.list{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:24px}
+.list li{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600}
+.list svg{width:18px;height:18px;flex:none;stroke:#E01E23;stroke-width:2.25;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.cta{display:inline-flex;align-items:center;gap:8px;background:#E01E23;color:#fff;font-weight:700;font-size:14px;padding:11px 22px;border-radius:9px;text-decoration:none;transition:.15s}
+.cta:hover{background:#B3171B}
+.cta svg{width:17px;height:17px;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;fill:none}
+@media(max-width:760px){.sec{grid-template-columns:1fr}.visual{order:-1;height:220px}}
+</style></head>
+<body>
+<div class="stage">
+  <section class="sec">
+    <div class="visual"><svg viewBox="0 0 24 24"><path d="M3 9l9-6 9 6v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 21V12h6v9"/></svg></div>
+    <div class="content">
+      <span class="kicker">Inventory</span>
+      <h2>Stock that takes care of itself</h2>
+      <p>Store your merch in our managed warehouses and we'll track, replenish, and ship it — so you never run out mid-quarter.</p>
+      <ul class="list">
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Real-time stock visibility</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Automatic low-stock alerts</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Regional hub allocation</li>
+      </ul>
+      <a class="cta" href="#">See how it works <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </section>
+</div>
+</body></html>

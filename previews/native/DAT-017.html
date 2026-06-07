@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:20px;padding-right:20px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:28px 30px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:480px}
+.card svg{width:100%;height:auto;display:block}
+.head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+h3{font-size:18px;font-weight:800}
+.sub{font-size:13px;color:#AFAFAF;margin-bottom:20px}
+.tot{font-size:13px;font-weight:700;color:#E01E23}
+.bar{fill:#E01E23}
+.bar:hover{fill:#B3171B}
+.gl{stroke:#ECECF0;stroke-width:1}
+.ax{font-family:Manrope,sans-serif;font-size:11px;font-weight:600;fill:#AFAFAF}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <div class="head"><h3>Monthly orders</h3><span class="tot">+18% YoY</span></div>
+    <div class="sub">Units shipped per month, 2026</div>
+    <svg width="420" height="200" viewBox="0 0 420 200">
+      <line class="gl" x1="34" y1="20" x2="420" y2="20"/>
+      <line class="gl" x1="34" y1="70" x2="420" y2="70"/>
+      <line class="gl" x1="34" y1="120" x2="420" y2="120"/>
+      <line class="gl" x1="34" y1="170" x2="420" y2="170"/>
+      <text class="ax" x="0" y="24">3K</text><text class="ax" x="0" y="74">2K</text><text class="ax" x="0" y="124">1K</text><text class="ax" x="6" y="174">0</text>
+      <rect class="bar" x="48"  y="105" width="34" height="65" rx="4"/>
+      <rect class="bar" x="100" y="80"  width="34" height="90" rx="4"/>
+      <rect class="bar" x="152" y="120" width="34" height="50" rx="4"/>
+      <rect class="bar" x="204" y="55"  width="34" height="115" rx="4"/>
+      <rect class="bar" x="256" y="40"  width="34" height="130" rx="4"/>
+      <rect class="bar" x="308" y="70"  width="34" height="100" rx="4"/>
+      <rect class="bar" x="360" y="30"  width="34" height="140" rx="4"/>
+      <text class="ax" x="55" y="190">Jan</text><text class="ax" x="106" y="190">Feb</text><text class="ax" x="156" y="190">Mar</text><text class="ax" x="211" y="190">Apr</text><text class="ax" x="265" y="190">May</text><text class="ax" x="316" y="190">Jun</text><text class="ax" x="370" y="190">Jul</text>
+    </svg>
+  </div>
+  <p class="caption">DAT-017 · Chart Card Bar</p>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.schem{background:#fff;border:1px solid #E7E7EC;border-radius:16px;padding:32px}
+.head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:24px}
+.head h3{font-size:20px;font-weight:800;letter-spacing:-.3px}
+.head .meta{font-size:12px;font-weight:600;color:#AFAFAF;font-family:ui-monospace,monospace}
+.stage{background:#FAFAFA;border:1px dashed #E7E7EC;border-radius:12px;padding:28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cell{background:#fff;border:1px solid #E7E7EC;border-radius:10px;padding:20px}
+.ico{width:40px;height:40px;border-radius:9px;background:#121212;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.ico svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.cell.accent .ico{background:#E01E23}
+.cell h4{font-size:14px;font-weight:800;margin-bottom:8px}
+.cell i{display:block;height:8px;border-radius:4px;background:#ECECF0;margin-bottom:6px}
+.cell i:nth-of-type(1){width:100%}.cell i:nth-of-type(2){width:65%}
+.note{margin-top:18px;text-align:center;font-size:12px;font-weight:600;color:#AFAFAF}
+@media (max-width:560px){body{padding:16px}.schem{padding:22px}.stage{padding:18px}.grid{grid-template-columns:1fr 1fr}}
+@media (max-width:400px){.grid{grid-template-columns:1fr}}
+</style></head>
+<body>
+<div class="schem">
+  <div class="head"><h3>Feature Grid 3×2</h3><span class="meta">3 cols × 2 rows</span></div>
+  <div class="stage">
+    <div class="grid">
+      <div class="cell accent"><div class="ico"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></div><h4>Feature 1</h4><i></i><i></i></div>
+      <div class="cell"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/></svg></div><h4>Feature 2</h4><i></i><i></i></div>
+      <div class="cell"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 12h18"/></svg></div><h4>Feature 3</h4><i></i><i></i></div>
+      <div class="cell"><div class="ico"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><h4>Feature 4</h4><i></i><i></i></div>
+      <div class="cell accent"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4H22l-6 4.4 2.3 7.2L12 16.6 5.7 21l2.3-7.2-6-4.4h7.6z"/></svg></div><h4>Feature 5</h4><i></i><i></i></div>
+      <div class="cell"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/></svg></div><h4>Feature 6</h4><i></i><i></i></div>
+    </div>
+    <div class="note">3-column × 2-row feature grid · gap: 18px</div>
+  </div>
+</div>
+</body></html>

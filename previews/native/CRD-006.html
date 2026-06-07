@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{min-height:100vh;display:flex;align-items:center;justify-content:center}
+.card{background:#fff;border:1px solid #E7E7EC;border-radius:14px;box-shadow:0 6px 22px rgba(18,18,18,.09);overflow:hidden;max-width:300px}
+.visual{height:240px;background:#FDF2F2;display:flex;align-items:center;justify-content:center;position:relative}
+.visual svg{width:90px;height:90px}
+.fav{position:absolute;top:12px;right:12px;width:32px;height:32px;border-radius:9999px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 2px rgba(18,18,18,.1)}
+.fav svg{width:17px;height:17px;stroke:#E01E23;stroke-width:1.75;fill:none}
+.body{padding:20px}
+.name{font-size:16px;font-weight:700}
+.cat{font-size:12px;color:#AFAFAF;margin-top:2px}
+.row{display:flex;align-items:center;justify-content:space-between;margin-top:16px}
+.price{font-size:20px;font-weight:800;letter-spacing:-.3px}
+.add{display:inline-flex;align-items:center;gap:7px;background:#E01E23;color:#fff;font-weight:700;font-size:13px;padding:10px 15px;border-radius:9px;border:0;cursor:pointer;transition:.15s}
+.add:hover{background:#B3171B}
+.add svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;fill:none}
+</style></head>
+<body>
+<div class="stage">
+  <article class="card">
+    <div class="visual">
+      <span class="fav"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="#E01E23" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l3-6h12l3 6"/><path d="M3 9v10a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/><path d="M8 9a4 4 0 0 0 8 0"/></svg>
+    </div>
+    <div class="body">
+      <div class="name">Heavyweight Zip Hoodie</div>
+      <div class="cat">Apparel · Charcoal</div>
+      <div class="row">
+        <span class="price">$58.00</span>
+        <button class="add"><svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>Add</button>
+      </div>
+    </div>
+  </article>
+</div>
+</body></html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{position:relative;min-height:300px;border-radius:16px;background:#FAFAFA;border:1px solid #E7E7EC;overflow:hidden;display:flex;align-items:flex-end;justify-content:flex-end;padding:24px}
+.toast{display:flex;align-items:center;gap:14px;background:#121212;color:#FAFAFA;border-radius:12px;padding:16px 18px;box-shadow:0 6px 22px rgba(18,18,18,.18);width:min(320px,100%)}
+.check{flex:none;width:38px;height:38px;border-radius:9999px;background:#16A34A;display:flex;align-items:center;justify-content:center}
+.toast .body{flex:1}
+.toast .body strong{display:block;font-size:14px;font-weight:700}
+.toast .body span{font-size:13px;color:#AFAFAF}
+.toast .x{color:#AFAFAF;cursor:pointer}
+.tag{position:absolute;top:14px;left:14px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF}
+</style></head>
+<body>
+<div class="stage">
+  <span class="tag">MOD-007 · Toast Success</span>
+  <div class="toast">
+    <span class="check"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4 10-10"/></svg></span>
+    <div class="body"><strong>Order placed</strong><span>Confirmation sent to your inbox</span></div>
+    <span class="x"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span>
+  </div>
+</div>
+</body></html>

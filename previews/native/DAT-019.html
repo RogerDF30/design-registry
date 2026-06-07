@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:22px;padding-right:22px}.row{flex-direction:column;align-items:center;gap:20px}.legend{width:100%}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:30px 34px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:440px}
+h3{font-size:18px;font-weight:800;margin-bottom:4px}
+.sub{font-size:13px;color:#AFAFAF;margin-bottom:18px}
+.row{display:flex;align-items:center;gap:28px}
+.donut{position:relative;flex:none}
+.donut svg{transform:rotate(-90deg)}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.center .n{font-size:26px;font-weight:800;letter-spacing:-.5px}
+.center .l{font-size:11px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF}
+.legend{flex:1}
+.li{display:flex;align-items:center;gap:10px;padding:7px 0;font-size:14px;font-weight:600}
+.li .d{width:11px;height:11px;border-radius:3px}
+.li .p{margin-left:auto;color:#5A5A60;font-weight:700}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <h3>Sales by category</h3>
+    <div class="sub">Share of revenue, this quarter</div>
+    <div class="row">
+      <div class="donut">
+        <svg width="150" height="150" viewBox="0 0 150 150">
+          <circle cx="75" cy="75" r="58" fill="none" stroke="#E01E23" stroke-width="22" stroke-dasharray="164 200" stroke-dashoffset="0"/>
+          <circle cx="75" cy="75" r="58" fill="none" stroke="#121212" stroke-width="22" stroke-dasharray="109 255" stroke-dashoffset="-164"/>
+          <circle cx="75" cy="75" r="58" fill="none" stroke="#AFAFAF" stroke-width="22" stroke-dasharray="55 309" stroke-dashoffset="-273"/>
+          <circle cx="75" cy="75" r="58" fill="none" stroke="#E7E7EC" stroke-width="22" stroke-dasharray="36 328" stroke-dashoffset="-328"/>
+        </svg>
+        <div class="center"><span class="n">$184K</span><span class="l">Total</span></div>
+      </div>
+      <div class="legend">
+        <div class="li"><span class="d" style="background:#E01E23"></span>Apparel <span class="p">45%</span></div>
+        <div class="li"><span class="d" style="background:#121212"></span>Drinkware <span class="p">30%</span></div>
+        <div class="li"><span class="d" style="background:#AFAFAF"></span>Bags <span class="p">15%</span></div>
+        <div class="li"><span class="d" style="background:#E7E7EC"></span>Other <span class="p">10%</span></div>
+      </div>
+    </div>
+  </div>
+  <p class="caption">DAT-019 · Chart Card Donut</p>
+  </div>
+</div>
+</body></html>

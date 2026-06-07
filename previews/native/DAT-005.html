@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%}
+@media (max-width:560px){body{padding:16px}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px;width:100%;max-width:760px;margin:0 auto}
+.stat{background:#FFF;border:1px solid #E7E7EC;border-radius:14px;padding:24px 26px;box-shadow:0 1px 2px rgba(18,18,18,.05)}
+.lbl{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60}
+.num{font-size:38px;font-weight:800;color:#121212;margin:8px 0 4px;letter-spacing:-1px}
+.delta{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700}
+.delta svg{width:14px;height:14px}
+.up{color:#1E9E5A}
+.dn{color:#E01E23}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="grid">
+    <div class="stat"><div class="lbl">Revenue (MTD)</div><div class="num">$184.2K</div><span class="delta up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 15 12 9 18 15"/></svg>12.4% vs last mo.</span></div>
+    <div class="stat"><div class="lbl">Open orders</div><div class="num">47</div><span class="delta up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 15 12 9 18 15"/></svg>6 new today</span></div>
+    <div class="stat"><div class="lbl">Avg. fulfillment</div><div class="num">4.1d</div><span class="delta dn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>0.3d slower</span></div>
+  </div>
+  <p class="caption">DAT-005 · Stats Row 3</p>
+  </div>
+</div>
+</body></html>

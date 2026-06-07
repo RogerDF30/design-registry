@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{position:relative;min-height:300px;border-radius:16px;background:#FAFAFA;border:1px solid #E7E7EC;display:flex;align-items:center;justify-content:center}
+.anchor{position:relative}
+.trigger{width:42px;height:42px;border-radius:9999px;border:1px solid #E7E7EC;background:#fff;display:flex;align-items:center;justify-content:center;color:#5A5A60}
+.tip{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(100% + 12px);background:#121212;color:#fff;font-size:13px;font-weight:600;padding:8px 12px;border-radius:7px;white-space:nowrap}
+.tip::after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:6px solid transparent;border-top-color:#121212}
+.tag{position:absolute;top:14px;left:14px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF}
+</style></head>
+<body>
+<div class="stage">
+  <span class="tag">MOD-014 · Tooltip Standard</span>
+  <div class="anchor">
+    <div class="tip">Add to favorites</div>
+    <button class="trigger"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4 2.5 5 5.5.8-4 3.9 1 5.5L12 16.8 7.5 19l1-5.5-4-3.9 5.5-.8Z"/></svg></button>
+  </div>
+</div>
+</body></html>

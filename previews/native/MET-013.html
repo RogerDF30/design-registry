@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.tag{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;margin-bottom:16px;display:block}
+.pad{width:min(280px,100%);background:#fff;border:1px solid #E7E7EC;border-radius:16px;padding:20px;box-shadow:0 6px 22px rgba(18,18,18,.09)}
+.display{background:#121212;color:#fff;border-radius:10px;text-align:right;font-weight:800;font-size:30px;padding:16px 18px;margin-bottom:16px;letter-spacing:2px}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.key{aspect-ratio:1.3;border:1px solid #E7E7EC;background:#fff;border-radius:10px;font-family:inherit;font-size:20px;font-weight:700;color:#121212;cursor:pointer}
+.key:hover{background:#FAFAFA}
+.key.act{background:#E01E23;color:#fff;border-color:#E01E23}
+.key.ghost{background:#FAFAFA;color:#5A5A60;font-size:16px;font-weight:700}
+</style></head>
+<body>
+<span class="tag">MET-013 · Keypad</span>
+<div class="pad">
+  <div class="display">4 9 2 •</div>
+  <div class="keys">
+    <button class="key">1</button><button class="key">2</button><button class="key">3</button>
+    <button class="key">4</button><button class="key">5</button><button class="key">6</button>
+    <button class="key">7</button><button class="key">8</button><button class="key">9</button>
+    <button class="key ghost">C</button><button class="key">0</button>
+    <button class="key act"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:block;margin:auto"><path d="m5 12 5 5L20 7"/></svg></button>
+  </div>
+</div>
+</body></html>

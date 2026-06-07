@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.tag{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;margin-bottom:16px;display:block}
+.grid{width:680px;max-width:100%;background:#fff;border:1px solid #E7E7EC;border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(18,18,18,.05)}
+.bar{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid #E7E7EC}
+.search{flex:1;display:flex;align-items:center;gap:8px;border:1px solid #E7E7EC;border-radius:8px;padding:8px 12px}
+.search input{border:none;outline:none;font-family:inherit;font-size:14px;flex:1;color:#121212}
+.search svg{color:#AFAFAF}
+.chip{font-size:12px;font-weight:700;padding:7px 12px;border-radius:8px;background:#FDF2F2;color:#E01E23}
+.tscroll{overflow-x:auto}
+table{width:100%;min-width:440px;border-collapse:collapse}
+th{text-align:left;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;padding:12px 16px;background:#FAFAFA;border-bottom:1px solid #E7E7EC;cursor:pointer}
+th .s{display:inline-flex;align-items:center;gap:5px}
+th .arrow{color:#E01E23}
+td{padding:13px 16px;font-size:14px;border-bottom:1px solid #ECECF0}
+tr:last-child td{border-bottom:none}
+.sku{font-family:ui-monospace,monospace;font-size:12px;color:#5A5A60}
+.pill{font-size:11px;font-weight:700;padding:3px 9px;border-radius:9999px}
+.ok{background:#F0FDF4;color:#15803D}
+.low{background:#FDF2F2;color:#E01E23}
+.right{text-align:right;font-weight:700}
+</style></head>
+<body>
+<span class="tag">MET-009 · Data Grid</span>
+<div class="grid">
+  <div class="bar">
+    <div class="search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3-3"/></svg>
+      <input placeholder="Filter products…" value="hoodie">
+    </div>
+    <span class="chip">3 results</span>
+  </div>
+  <div class="tscroll">
+  <table>
+    <thead><tr>
+      <th><span class="s">Product <svg class="arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg></span></th>
+      <th>SKU</th><th>Stock</th><th class="right">Price</th>
+    </tr></thead>
+    <tbody>
+      <tr><td>Heavyweight Hoodie</td><td class="sku">CS-HD-204</td><td><span class="pill ok">In stock</span></td><td class="right">$48.00</td></tr>
+      <tr><td>Zip-up Hoodie</td><td class="sku">CS-HD-211</td><td><span class="pill low">Low · 4</span></td><td class="right">$54.00</td></tr>
+      <tr><td>Cropped Hoodie</td><td class="sku">CS-HD-219</td><td><span class="pill ok">In stock</span></td><td class="right">$44.00</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div>
+</body></html>

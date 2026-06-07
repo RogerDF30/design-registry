@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;max-width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:20px;padding-right:20px}.two{flex-direction:column;gap:0}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:36px 40px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:460px}
+h2{font-size:22px;font-weight:800;margin-bottom:4px}
+.intro{font-size:14px;color:#5A5A60;margin-bottom:22px}
+.lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;margin-bottom:8px}
+.fld,.ta{width:100%;font-family:inherit;font-size:15px;font-weight:500;color:#121212;background:#FFF;border:1px solid #E7E7EC;border-radius:8px;padding:12px 14px;outline:none;transition:border-color .15s,box-shadow .15s}
+.fld::placeholder,.ta::placeholder{color:#AFAFAF;font-weight:400}
+.fld:focus,.ta:focus{border-color:#E01E23;box-shadow:0 0 0 3px rgba(224,30,35,.15)}
+.ta{resize:vertical;min-height:96px;line-height:1.5}
+.fg{margin-bottom:16px}
+.two{display:flex;gap:14px}
+.two .fg{flex:1}
+.submit{width:100%;font-family:inherit;font-weight:700;font-size:15px;color:#FFF;background:#E01E23;border:none;border-radius:8px;padding:14px;cursor:pointer;transition:background .15s}
+.submit:hover{background:#B3171B}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <h2>Get in touch</h2>
+    <p class="intro">Tell us about your project and our team will reply within one business day.</p>
+    <div class="two">
+      <div class="fg"><label class="lbl">First name</label><input class="fld" placeholder="Roger"></div>
+      <div class="fg"><label class="lbl">Last name</label><input class="fld" placeholder="Daniel"></div>
+    </div>
+    <div class="fg"><label class="lbl">Email</label><input class="fld" type="email" placeholder="you@company.com"></div>
+    <div class="fg"><label class="lbl">Message</label><textarea class="ta" placeholder="Roughly 300 hoodies for a Q3 launch…"></textarea></div>
+    <button class="submit">Send message</button>
+  </div>
+  <p class="caption">FRM-016 · Contact Form</p>
+  </div>
+</div>
+</body></html>

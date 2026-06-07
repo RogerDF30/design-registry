@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{position:relative;min-height:300px;border-radius:16px;background:#FAFAFA;border:1px solid #E7E7EC;overflow:hidden}
+.toast{position:absolute;top:24px;right:24px;left:24px;display:flex;align-items:center;gap:14px;background:#121212;color:#FAFAFA;border-radius:12px;padding:15px 18px;box-shadow:0 6px 22px rgba(18,18,18,.18);width:auto;max-width:320px;margin-left:auto;animation:slidein 3.4s ease-in-out infinite}
+@media (min-width:420px){.toast{left:auto;width:320px}}
+@keyframes slidein{
+  0%{transform:translateX(140%);opacity:0}
+  12%{transform:translateX(0);opacity:1}
+  78%{transform:translateX(0);opacity:1}
+  92%{transform:translateX(140%);opacity:0}
+  100%{transform:translateX(140%);opacity:0}
+}
+.ic{flex:none;width:38px;height:38px;border-radius:9999px;background:#E01E23;display:flex;align-items:center;justify-content:center}
+.toast .body strong{display:block;font-size:14px;font-weight:700}
+.toast .body span{font-size:13px;color:#AFAFAF}
+.chip{position:absolute;bottom:18px;left:18px;font-size:12px;font-weight:600;background:#fff;border:1px solid #E7E7EC;border-radius:9999px;padding:6px 12px;color:#5A5A60}
+.chip b{color:#E01E23}
+.tag{position:absolute;top:14px;left:14px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF}
+</style></head>
+<body>
+<div class="stage">
+  <span class="tag">MOD-019 · Notify Toast</span>
+  <div class="toast">
+    <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></span>
+    <div class="body"><strong>New order received</strong><span>Acme Corp · 120 units · $5,760</span></div>
+  </div>
+  <span class="chip">Slide-in · <b>on new notification</b></span>
+</div>
+</body></html>

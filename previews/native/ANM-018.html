@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;min-height:300px;border:1px solid #E7E7EC;border-radius:16px;background:#FFFFFF;padding:32px;overflow:hidden}
+.frame{position:relative;width:100%;max-width:520px;height:170px;border-radius:14px;overflow:hidden;background:#121212}
+.bg{position:absolute;inset:-20% -40%;background:repeating-linear-gradient(120deg,#1b1b1b 0 60px,#222 60px 120px)}
+@keyframes lazy{0%{transform:translateX(0)}50%{transform:translateX(60px)}100%{transform:translateX(0)}}
+.lazy{animation:lazy 4.5s ease-in-out infinite}
+.label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#FAFAFA;font-weight:800;font-size:22px;letter-spacing:-.5px}
+.label b{color:#E01E23}
+.chip{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;background:#FFFFFF;border:1px solid #E7E7EC;border-radius:9999px;padding:8px 16px}
+.chip b{color:#121212;font-weight:700}
+.chip .tag{color:#E01E23;font-weight:700}
+.note{font-size:11px;font-weight:500;letter-spacing:.3px;color:#AFAFAF;text-transform:none}
+.chip{flex-wrap:wrap;max-width:100%}
+@media (max-width:560px){body{padding:16px}.stage{padding:24px 16px}}
+</style></head>
+<body>
+<div class="stage">
+  <div class="frame">
+    <div class="bg lazy"></div>
+    <div class="label">CompanyStore<b>.</b>IO</div>
+  </div>
+  <span class="chip"><b>Lazy Parallax</b><span class="tag">· slow depth drift on scroll</span><span class="note">loops to preview motion</span></span>
+</div>
+</body></html>

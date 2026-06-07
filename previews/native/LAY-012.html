@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.schem{background:#fff;border:1px solid #E7E7EC;border-radius:16px;padding:32px}
+.head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:24px}
+.head h3{font-size:20px;font-weight:800;letter-spacing:-.3px}
+.head .meta{font-size:12px;font-weight:600;color:#AFAFAF;font-family:ui-monospace,monospace}
+.stage{background:#FAFAFA;border:1px dashed #E7E7EC;border-radius:12px;padding:28px}
+.row{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid #E7E7EC;border-radius:10px;overflow:hidden}
+.kpi{padding:30px 18px;text-align:center;border-right:1px solid #ECECF0}
+.kpi:last-child{border-right:0}
+.kpi .num{font-size:38px;font-weight:800;letter-spacing:-1.5px;color:#E01E23}
+.kpi .lbl{font-size:12px;font-weight:600;color:#5A5A60;margin-top:6px}
+.note{margin-top:18px;text-align:center;font-size:12px;font-weight:600;color:#AFAFAF}
+@media (max-width:560px){body{padding:16px}.schem{padding:22px}.stage{padding:18px}.row{grid-template-columns:1fr 1fr}.kpi{border-bottom:1px solid #ECECF0}.kpi:nth-child(2n){border-right:0}.kpi:nth-last-child(-n+2){border-bottom:0}}
+</style></head>
+<body>
+<div class="schem">
+  <div class="head"><h3>Stats Row</h3><span class="meta">horizontal KPI bar · 3–5 blocks</span></div>
+  <div class="stage">
+    <div class="row">
+      <div class="kpi"><div class="num">2.4M</div><div class="lbl">Shipped</div></div>
+      <div class="kpi"><div class="num">98%</div><div class="lbl">On-time</div></div>
+      <div class="kpi"><div class="num">120+</div><div class="lbl">Countries</div></div>
+      <div class="kpi"><div class="num">4.9★</div><div class="lbl">Rating</div></div>
+    </div>
+    <div class="note">Single-row KPI bar with vertical dividers between blocks</div>
+  </div>
+</div>
+</body></html>

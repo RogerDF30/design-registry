@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.tag{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;margin-bottom:16px;display:block}
+.hover{position:relative;width:min(300px,100%);aspect-ratio:1;border-radius:16px;overflow:hidden;box-shadow:0 6px 22px rgba(18,18,18,.09);cursor:pointer}
+.base{position:absolute;inset:0;background:linear-gradient(135deg,#121212,#2a2a2a);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.85);font-weight:800;font-size:18px}
+.base .dot{color:#E01E23}
+.over{position:absolute;inset:0;background:rgba(224,30,35,.94);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;opacity:0;transform:translateY(12px);transition:opacity .25s ease,transform .25s ease}
+.hover:hover .over{opacity:1;transform:translateY(0)}
+.over h3{font-size:22px;font-weight:800}
+.over p{font-size:14px;color:rgba(255,255,255,.9);margin-top:6px}
+.over .btn{margin-top:14px;align-self:flex-start;background:#fff;color:#E01E23;font-weight:700;font-size:13px;padding:9px 16px;border-radius:8px}
+.cap{margin-top:12px;font-size:13px;color:#5A5A60}
+</style></head>
+<body>
+<span class="tag">MET-017 · Hover Box</span>
+<div class="hover">
+  <div class="base">CompanyStore<span class="dot">.</span>IO</div>
+  <div class="over">
+    <h3>Heavyweight Hoodie</h3>
+    <p>400gsm fleece · 6 colorways · print-ready</p>
+    <span class="btn">View product</span>
+  </div>
+</div>
+<p class="cap">Hover the card to reveal the red overlay.</p>
+</body></html>

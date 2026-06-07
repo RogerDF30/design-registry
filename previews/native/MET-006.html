@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.tag{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;margin-bottom:16px;display:block}
+.card{width:min(300px,100%);background:#fff;border:1px solid #E7E7EC;border-radius:16px;padding:26px;text-align:center;box-shadow:0 1px 2px rgba(18,18,18,.05)}
+.gwrap{position:relative}
+.gwrap svg{display:block;width:100%;max-width:248px;height:auto;margin:0 auto}
+.val{position:absolute;left:0;right:0;top:64%;transform:translateY(-50%);font-size:clamp(34px,11vw,44px);font-weight:800}
+.val span{font-size:18px;color:#AFAFAF;font-weight:700}
+.cap{font-size:13px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;margin-top:8px}
+</style></head>
+<body>
+<span class="tag">MET-006 · Gauge Arc</span>
+<div class="card">
+  <div class="gwrap">
+    <svg width="248" height="150" viewBox="0 0 248 150">
+      <!-- track: semicircle r=104, center 124,124 -->
+      <path d="M20 124 A104 104 0 0 1 228 124" fill="none" stroke="#E7E7EC" stroke-width="18" stroke-linecap="round"/>
+      <!-- value 75% of 180deg = 135deg sweep. end point at angle 180-135=45deg -->
+      <path d="M20 124 A104 104 0 0 1 197.5 50.5" fill="none" stroke="#E01E23" stroke-width="18" stroke-linecap="round"/>
+    </svg>
+    <div class="val">75<span>/100</span></div>
+  </div>
+  <div class="cap">Stock Health Score</div>
+</div>
+</body></html>

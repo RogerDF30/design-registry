@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;max-width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:20px;padding-right:20px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:36px 40px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:420px}
+.lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;margin-bottom:14px}
+.row{display:flex;align-items:center;gap:13px;cursor:pointer;padding:11px 14px;border:1px solid #E7E7EC;border-radius:8px;margin-top:10px;transition:border-color .15s}
+.row.on{border-color:#E01E23;background:#FDF2F2}
+.dot{flex:none;width:21px;height:21px;border-radius:50%;border:2px solid #E7E7EC;display:flex;align-items:center;justify-content:center}
+.row.on .dot{border-color:#E01E23}
+.dot i{width:11px;height:11px;border-radius:50%;background:#E01E23;display:none}
+.row.on .dot i{display:block}
+.txt{font-size:15px;font-weight:600;color:#121212}
+.sub{font-size:13px;font-weight:400;color:#AFAFAF;margin-left:auto}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <span class="lbl">Shipping speed</span>
+    <label class="row"><span class="dot"><i></i></span><span class="txt">Standard ground</span><span class="sub">5–7 days · Free</span></label>
+    <label class="row on"><span class="dot"><i></i></span><span class="txt">Expedited</span><span class="sub">2–3 days · $12</span></label>
+    <label class="row"><span class="dot"><i></i></span><span class="txt">Overnight</span><span class="sub">Next day · $35</span></label>
+  </div>
+  <p class="caption">FRM-010 · Radio Group</p>
+  </div>
+</div>
+</body></html>

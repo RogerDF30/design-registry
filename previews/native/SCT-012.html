@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{min-height:100vh;display:flex;align-items:center;justify-content:center}
+.poll{background:#fff;border:1px solid #E7E7EC;border-radius:16px;box-shadow:0 6px 22px rgba(18,18,18,.09);padding:30px;max-width:420px;width:100%}
+.kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#E01E23}
+.poll h2{font-size:20px;font-weight:800;letter-spacing:-.3px;margin:8px 0 22px}
+.opt{margin-bottom:16px}
+.opt.win .row{font-weight:700}
+.row{display:flex;justify-content:space-between;font-size:14px;margin-bottom:7px}
+.row .pc{color:#5A5A60;font-weight:700}
+.opt.win .pc{color:#E01E23}
+.bar{height:9px;background:#F1F1F4;border-radius:9999px;overflow:hidden}
+.fill{height:100%;border-radius:9999px;background:#AFAFAF}
+.opt.win .fill{background:#E01E23}
+.foot{display:flex;align-items:center;justify-content:space-between;margin-top:22px;padding-top:16px;border-top:1px solid #ECECF0;font-size:12px;color:#AFAFAF}
+.vote{background:#E01E23;color:#fff;border:0;font-weight:700;font-size:13px;padding:9px 18px;border-radius:9px;cursor:pointer;transition:.15s}
+.vote:hover{background:#B3171B}
+</style></head>
+<body>
+<div class="stage">
+  <section class="poll">
+    <span class="kicker">Team poll</span>
+    <h2>Which item should we add to the Q3 catalog?</h2>
+    <div class="opt win">
+      <div class="row"><span>Quarter-zip pullover</span><span class="pc">46%</span></div>
+      <div class="bar"><div class="fill" style="width:46%"></div></div>
+    </div>
+    <div class="opt">
+      <div class="row"><span>Crossbody sling bag</span><span class="pc">31%</span></div>
+      <div class="bar"><div class="fill" style="width:31%"></div></div>
+    </div>
+    <div class="opt">
+      <div class="row"><span>Enamel travel mug</span><span class="pc">23%</span></div>
+      <div class="bar"><div class="fill" style="width:23%"></div></div>
+    </div>
+    <div class="foot"><span>1,284 votes · 2 days left</span><button class="vote">Cast vote</button></div>
+  </section>
+</div>
+</body></html>

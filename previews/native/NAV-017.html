@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.rail{width:72px;background:#121212;border-radius:16px;padding:18px 0;display:flex;flex-direction:column;align-items:center;gap:8px;box-shadow:0 6px 22px rgba(18,18,18,.09)}
+.logo{margin-bottom:12px}
+.item{position:relative;width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#AFAFAF;text-decoration:none;transition:background .15s,color .15s}
+.item svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.item:hover{background:rgba(255,255,255,.07);color:#FAFAFA}
+.item.active{background:#E01E23;color:#FFFFFF}
+.tip{position:absolute;left:54px;top:50%;transform:translateY(-50%);background:#121212;color:#FAFAFA;font-size:12px;font-weight:600;padding:6px 11px;border-radius:7px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s;box-shadow:0 6px 22px rgba(18,18,18,.2);border:1px solid #5A5A60}
+.tip::before{content:"";position:absolute;left:-5px;top:50%;transform:translateY(-50%);border:5px solid transparent;border-right-color:#121212}
+.item:hover .tip{opacity:1}
+.spacer{flex:1}
+.stage{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+@media (max-width:560px){body{padding:16px}}
+.note{font-size:13px;color:#5A5A60;font-weight:600}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF}
+</style></head>
+<body>
+<div class="stage">
+<aside class="rail">
+  <div class="logo"><svg width="28" height="28" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect width="40" height="40" rx="9" fill="#E01E23"/><path d="M26 14.5a8 8 0 1 0 0 11" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><circle cx="27.5" cy="20" r="2.4" fill="#fff"/></svg></div>
+  <a class="item active" href="#"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg><span class="tip">Dashboard</span></a>
+  <a class="item" href="#"><svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg><span class="tip">Orders</span></a>
+  <a class="item" href="#"><svg viewBox="0 0 24 24"><path d="M20 7l-9-4-9 4 9 4 9-4z"/><path d="M2 7v10l9 4 9-4V7"/></svg><span class="tip">Catalog</span></a>
+  <a class="item" href="#"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg><span class="tip">Reports</span></a>
+  <div class="spacer"></div>
+  <a class="item" href="#"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 0 1-4 0v-.1A1.7 1.7 0 0 0 6 19.4a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 4.5 13.6 2 2 0 0 1 3 12a2 2 0 0 1 1.5-1.9 1.7 1.7 0 0 0 1-2.9l-.1-.1A2 2 0 1 1 8.2 4.3l.1.1a1.7 1.7 0 0 0 2.9-1.2V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span class="tip">Settings</span></a>
+</aside>
+<span class="note">Hover a rail icon to reveal its tooltip label</span>
+</div>
+<p class="caption">NAV-017 · Side Menu Compact (icon rail + tooltips)</p>
+</body></html>

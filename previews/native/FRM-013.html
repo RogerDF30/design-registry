@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;max-width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:20px;padding-right:20px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:28px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:460px}
+.lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;margin-bottom:14px}
+.drop{border:2px dashed #E01E23;background:#FDF2F2;border-radius:12px;padding:42px 28px;text-align:center;cursor:pointer}
+.ring{width:54px;height:54px;border-radius:50%;background:#FFF;border:1px solid #E7E7EC;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;color:#E01E23}
+.ring svg{width:24px;height:24px}
+.big{font-size:16px;font-weight:700;color:#121212}
+.big b{color:#E01E23}
+.small{font-size:13px;color:#AFAFAF;margin-top:5px}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <span class="lbl">Upload artwork</span>
+    <div class="drop">
+      <div class="ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg></div>
+      <div class="big">Drag & drop files, or <b>browse</b></div>
+      <div class="small">AI, EPS, PDF or PNG up to 25 MB — vector preferred</div>
+    </div>
+  </div>
+  <p class="caption">FRM-013 · File Upload Drop</p>
+  </div>
+</div>
+</body></html>

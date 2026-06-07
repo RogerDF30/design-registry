@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.schem{background:#fff;border:1px solid #E7E7EC;border-radius:16px;padding:32px}
+.head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:24px}
+.head h3{font-size:20px;font-weight:800;letter-spacing:-.3px}
+.head .meta{font-size:12px;font-weight:600;color:#AFAFAF;font-family:ui-monospace,monospace}
+.stage{background:#FAFAFA;border:1px dashed #E7E7EC;border-radius:12px;padding:24px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:96px;gap:16px}
+.tile{border-radius:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:13px;font-weight:700;color:#fff}
+.tile .sz{font-size:10px;font-weight:600;opacity:.75;letter-spacing:.5px}
+.dark{background:#121212}.red{background:#E01E23}.grey{background:#ECECF0;color:#5A5A60}
+.w2{grid-column:span 2}.w4{grid-column:span 4}.h2{grid-row:span 2}
+.note{margin-top:18px;text-align:center;font-size:12px;font-weight:600;color:#AFAFAF}
+@media (max-width:560px){body{padding:16px}.schem{padding:22px}.stage{padding:18px}.grid{grid-template-columns:1fr 1fr}.w4{grid-column:span 2}.w2{grid-column:span 2}.h2{grid-row:span 1}}
+@media (max-width:400px){.grid{grid-template-columns:1fr}.w4,.w2{grid-column:span 1}}
+</style></head>
+<body>
+<div class="schem">
+  <div class="head"><h3>Dashboard Grid</h3><span class="meta">mixed-size tiles · col-span</span></div>
+  <div class="stage">
+    <div class="grid">
+      <div class="tile red w4">Full-width banner<span class="sz">span 4</span></div>
+      <div class="tile dark w2 h2">Primary tile<span class="sz">span 2 × 2</span></div>
+      <div class="tile grey">Tile<span class="sz">1×1</span></div>
+      <div class="tile grey">Tile<span class="sz">1×1</span></div>
+      <div class="tile grey">Tile<span class="sz">1×1</span></div>
+      <div class="tile dark">Tile<span class="sz">1×1</span></div>
+      <div class="tile grey w2">Half-width tile<span class="sz">span 2</span></div>
+      <div class="tile grey w2">Half-width tile<span class="sz">span 2</span></div>
+    </div>
+    <div class="note">Mixed full / half / quarter tiles on a 4-column grid</div>
+  </div>
+</div>
+</body></html>

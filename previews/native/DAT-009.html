@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding:32px 28px;max-width:100%}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:36px 44px;box-shadow:0 6px 22px rgba(18,18,18,.09);text-align:center}
+.ring{position:relative;width:180px;height:180px;margin:0 auto}
+.ring svg{transform:rotate(-90deg)}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.big{font-size:42px;font-weight:800;letter-spacing:-1px;color:#121212}
+.sm{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;margin-top:2px}
+.title{font-size:13px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;margin-top:22px}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <div class="ring">
+      <svg width="180" height="180" viewBox="0 0 180 180">
+        <circle cx="90" cy="90" r="78" fill="none" stroke="#E7E7EC" stroke-width="16"/>
+        <circle cx="90" cy="90" r="78" fill="none" stroke="#E01E23" stroke-width="16" stroke-linecap="round" stroke-dasharray="490" stroke-dashoffset="142"/>
+      </svg>
+      <div class="center"><span class="big">71%</span><span class="sm">Capacity</span></div>
+    </div>
+    <div class="title">Q3 Production Utilization</div>
+  </div>
+  <p class="caption">DAT-009 · Progress Ring</p>
+  </div>
+</div>
+</body></html>

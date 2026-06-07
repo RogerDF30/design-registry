@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.tag{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;margin-bottom:16px;display:block}
+.card{width:100%;max-width:360px;background:#fff;border:1px solid #E7E7EC;border-radius:16px;padding:22px;box-shadow:0 1px 2px rgba(18,18,18,.05)}
+.card h3{font-size:16px;font-weight:800;margin-bottom:4px}
+.card .sub{font-size:13px;color:#AFAFAF;margin-bottom:18px}
+.swatches{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.sw{aspect-ratio:1;border-radius:9px;cursor:pointer;border:1px solid rgba(18,18,18,.06);position:relative}
+.sw.sel{box-shadow:0 0 0 2px #fff,0 0 0 4px #E01E23}
+.sw.sel::after{content:"";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 13 4 4 10-10'/%3E%3C/svg%3E") center no-repeat}
+.selected{display:flex;align-items:center;gap:12px;margin-top:18px;padding-top:16px;border-top:1px solid #ECECF0}
+.selected .big{width:42px;height:42px;border-radius:10px;background:#E01E23}
+.selected .info strong{display:block;font-size:14px;font-weight:800}
+.selected .info span{font-family:ui-monospace,monospace;font-size:12px;color:#5A5A60}
+</style></head>
+<body>
+<span class="tag">MET-020 · Color Picker</span>
+<div class="card">
+  <h3>Brand palette</h3>
+  <div class="sub">Choose a print color</div>
+  <div class="swatches">
+    <span class="sw sel" style="background:#E01E23"></span>
+    <span class="sw" style="background:#B3171B"></span>
+    <span class="sw" style="background:#121212"></span>
+    <span class="sw" style="background:#5A5A60"></span>
+    <span class="sw" style="background:#AFAFAF"></span>
+    <span class="sw" style="background:#FAFAFA"></span>
+    <span class="sw" style="background:#FDF2F2"></span>
+    <span class="sw" style="background:#16A34A"></span>
+    <span class="sw" style="background:#2563EB"></span>
+    <span class="sw" style="background:#EAB308"></span>
+    <span class="sw" style="background:#9333EA"></span>
+    <span class="sw" style="background:#FFFFFF"></span>
+  </div>
+  <div class="selected">
+    <span class="big"></span>
+    <div class="info"><strong>Brand Red</strong><span>#E01E23</span></div>
+  </div>
+</div>
+</body></html>

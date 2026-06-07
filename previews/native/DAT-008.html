@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:20px;padding-right:20px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:30px 34px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:460px}
+.item + .item{margin-top:24px}
+.head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.lbl{font-size:13px;font-weight:600;color:#121212}
+.pct{font-size:13px;font-weight:800;color:#E01E23}
+.track{height:9px;border-radius:9999px;background:#E7E7EC;overflow:hidden}
+.fill{height:9px;border-radius:9999px;background:#E01E23}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <div class="item"><div class="head"><span class="lbl">Artwork proofing</span><span class="pct">100%</span></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+    <div class="item"><div class="head"><span class="lbl">Production run</span><span class="pct">68%</span></div><div class="track"><div class="fill" style="width:68%"></div></div></div>
+    <div class="item"><div class="head"><span class="lbl">Quality check</span><span class="pct">35%</span></div><div class="track"><div class="fill" style="width:35%"></div></div></div>
+    <div class="item"><div class="head"><span class="lbl">Shipping</span><span class="pct">0%</span></div><div class="track"><div class="fill" style="width:0%"></div></div></div>
+  </div>
+  <p class="caption">DAT-008 · Progress Bar</p>
+  </div>
+</div>
+</body></html>

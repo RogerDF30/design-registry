@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.sec{max-width:920px;margin:0 auto;text-align:center}
+.kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#E01E23}
+.sec h2{font-size:34px;font-weight:800;letter-spacing:-.8px;margin:10px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:left;align-items:center}
+.card{background:#fff;border:1px solid #E7E7EC;border-radius:14px;padding:28px;box-shadow:0 1px 2px rgba(18,18,18,.05)}
+.card.hi{background:#E01E23;color:#fff;box-shadow:0 12px 30px rgba(224,30,35,.3);padding-top:36px;padding-bottom:36px}
+.tier{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#E01E23}
+.hi .tier{color:#fff}
+.popular{display:inline-block;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;background:#fff;color:#E01E23;padding:3px 9px;border-radius:9999px;margin-bottom:6px}
+.price{font-size:40px;font-weight:800;letter-spacing:-1.5px;margin:10px 0 2px}
+.price span{font-size:14px;font-weight:600;color:#AFAFAF;letter-spacing:0}
+.hi .price span{color:rgba(255,255,255,.7)}
+.feats{list-style:none;display:flex;flex-direction:column;gap:9px;margin:18px 0 22px}
+.feats li{display:flex;align-items:center;gap:8px;font-size:13px}
+.feats svg{width:16px;height:16px;flex:none;stroke:#E01E23;stroke-width:2.25;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.hi .feats svg{stroke:#fff}
+.cta{display:block;text-align:center;font-weight:700;font-size:13px;padding:11px;border-radius:9px;text-decoration:none;transition:.15s;background:#E01E23;color:#fff}
+.cta:hover{background:#B3171B}
+.hi .cta{background:#fff;color:#E01E23}
+.hi .cta:hover{background:#121212;color:#fff}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style></head>
+<body>
+<section class="sec">
+  <span class="kicker">Pricing</span>
+  <h2>Plans that scale with your team</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="tier">Starter</div>
+      <div class="price">$99<span>/mo</span></div>
+      <ul class="feats">
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Up to 50 products</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Domestic shipping</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Email support</li>
+      </ul>
+      <a class="cta" href="#">Choose Starter</a>
+    </div>
+    <div class="card hi">
+      <span class="popular">Most popular</span>
+      <div class="tier">Growth</div>
+      <div class="price">$249<span>/mo</span></div>
+      <ul class="feats">
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Unlimited products</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Global warehousing</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Auto new-hire kits</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Dedicated manager</li>
+      </ul>
+      <a class="cta" href="#">Choose Growth</a>
+    </div>
+    <div class="card">
+      <div class="tier">Enterprise</div>
+      <div class="price">Custom</div>
+      <ul class="feats">
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Custom integrations</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>SSO &amp; provisioning</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>SLA &amp; priority support</li>
+      </ul>
+      <a class="cta" href="#">Talk to sales</a>
+    </div>
+  </div>
+</section>
+</body></html>

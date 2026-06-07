@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.sec{max-width:900px;margin:0 auto}
+.head{text-align:center;margin-bottom:30px}
+.kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#E01E23}
+.head h2{font-size:32px;font-weight:800;letter-spacing:-.7px;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:140px;gap:12px}
+.cell{border-radius:12px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:14px}
+.cell span{position:relative;color:#fff;font-size:12px;font-weight:700;z-index:1}
+.cell::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(18,18,18,.45),transparent 60%)}
+.wide{grid-column:span 2}
+.tall{grid-row:span 2}
+.cell svg{position:absolute;width:38px;height:38px;top:14px;right:14px;opacity:.25;stroke:#fff;stroke-width:1.5;fill:none}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.wide,.tall{grid-column:auto;grid-row:auto}}
+</style></head>
+<body>
+<section class="sec">
+  <div class="head"><span class="kicker">Gallery</span><h2>The catalog in the wild</h2></div>
+  <div class="grid">
+    <div class="cell wide" style="background:linear-gradient(135deg,#E01E23,#121212)"><svg viewBox="0 0 24 24"><path d="M3 9l3-6h12l3 6"/><path d="M3 9v10a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/></svg><span>Apparel</span></div>
+    <div class="cell tall" style="background:linear-gradient(160deg,#121212,#5A5A60)"><svg viewBox="0 0 24 24"><path d="M4 7l8-4 8 4-8 4z"/><path d="M4 7v6l8 4 8-4V7"/></svg><span>Drinkware</span></div>
+    <div class="cell" style="background:linear-gradient(135deg,#B3171B,#E01E23)"><span>Caps</span></div>
+    <div class="cell" style="background:#FDF2F2"><span style="color:#E01E23">Totes</span></div>
+    <div class="cell wide" style="background:linear-gradient(135deg,#5A5A60,#121212)"><span>Tech accessories</span></div>
+    <div class="cell" style="background:linear-gradient(135deg,#E01E23,#B3171B)"><span>Notebooks</span></div>
+    <div class="cell" style="background:linear-gradient(135deg,#121212,#E01E23)"><span>Welcome kits</span></div>
+  </div>
+</section>
+</body></html>

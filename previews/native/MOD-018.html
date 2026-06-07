@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{position:relative;min-height:480px;border-radius:16px;background:#FAFAFA;border:1px solid #E7E7EC;overflow:hidden}
+.dim{position:absolute;inset:0;background:rgba(18,18,18,.45);display:flex;align-items:center;justify-content:center;padding:16px}
+.dialog{width:min(460px,100%);background:#fff;border-radius:14px;box-shadow:0 6px 22px rgba(18,18,18,.09);overflow:hidden}
+.bar{background:#E01E23;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:15px 20px}
+.bar strong{font-size:16px;font-weight:800}
+.bar button{background:rgba(255,255,255,.18);border:none;width:30px;height:30px;border-radius:7px;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.body{padding:24px;color:#5A5A60;font-size:14px}
+.body p{margin-bottom:14px}
+.foot{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px;padding:16px 20px;border-top:1px solid #E7E7EC;background:#FAFAFA}
+.btn{font-family:inherit;font-weight:700;font-size:14px;padding:10px 16px;border-radius:8px;cursor:pointer;border:1px solid transparent}
+.btn-ghost{background:#fff;border-color:#E7E7EC;color:#121212}
+.btn-red{background:#E01E23;color:#fff}.btn-red:hover{background:#B3171B}
+.tag{position:absolute;top:14px;left:14px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;z-index:2}
+</style></head>
+<body>
+<div class="stage">
+  <span class="tag">MOD-018 · Dialog with Title Bar</span>
+  <div class="dim">
+    <div class="dialog">
+      <div class="bar">
+        <strong>Export catalog</strong>
+        <button><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="body">
+        <p>Your export of 42 products will be generated as a CSV file and emailed to <strong style="color:#121212">roger@companystore.io</strong>.</p>
+        <p>Large exports may take a few minutes to prepare.</p>
+      </div>
+      <div class="foot">
+        <button class="btn btn-ghost">Cancel</button>
+        <button class="btn btn-red">Generate export</button>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

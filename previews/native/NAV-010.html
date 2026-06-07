@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.card{background:#FFFFFF;border:1px solid #E7E7EC;border-radius:14px;padding:22px 24px;box-shadow:0 1px 2px rgba(18,18,18,.05);max-width:720px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px}
+@media (max-width:560px){body{padding:16px}.card{padding:18px}}
+.tab{padding:9px 18px;border-radius:9999px;font-weight:600;font-size:14px;color:#5A5A60;text-decoration:none;background:#FAFAFA;border:1px solid #E7E7EC;transition:all .15s}
+.tab:hover{color:#121212;border-color:#AFAFAF}
+.tab.active{background:#E01E23;border-color:#E01E23;color:#FFFFFF}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF}
+</style></head>
+<body>
+<div class="card">
+  <nav class="tabs">
+    <a href="#" class="tab active">All</a>
+    <a href="#" class="tab">Apparel</a>
+    <a href="#" class="tab">Drinkware</a>
+    <a href="#" class="tab">Tech</a>
+    <a href="#" class="tab">Bags</a>
+  </nav>
+</div>
+<p class="caption">NAV-010 · Tab Bar Pill</p>
+</body></html>

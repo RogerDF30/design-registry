@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.ft{background:#121212;border-radius:16px;padding:40px 40px 24px;box-shadow:0 6px 22px rgba(18,18,18,.09)}
+.top{display:flex;flex-wrap:wrap;gap:32px 48px;align-items:flex-start;padding-bottom:30px}
+.brand{max-width:300px}
+.brand p{color:#AFAFAF;font-size:14px;margin-top:14px}
+.news{margin-left:auto;max-width:380px;width:100%}
+.news h4{color:#FAFAFA;font-size:16px;font-weight:800;margin-bottom:6px}
+.news .sub{color:#AFAFAF;font-size:13.5px;margin-bottom:14px}
+.form{display:flex;gap:10px}
+.form input{flex:1;background:#FFFFFF;border:1px solid transparent;border-radius:8px;padding:12px 14px;font-family:inherit;font-size:14px;color:#121212;outline:none}
+.form input::placeholder{color:#AFAFAF}
+.form input:focus{border-color:#E01E23}
+.form button{background:#E01E23;color:#FFFFFF;border:none;font-family:inherit;font-weight:700;font-size:14px;padding:0 22px;border-radius:8px;cursor:pointer;transition:background .15s;white-space:nowrap}
+.form button:hover{background:#B3171B}
+.bar{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;color:#5A5A60;font-size:13px;font-weight:500}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF}
+@media (max-width:560px){
+  body{padding:16px}
+  .ft{padding:30px 22px 22px}
+  .news{margin-left:0;max-width:100%}
+  .form{flex-direction:column;gap:10px}
+  .form input{width:100%}
+  .form button{padding:12px 22px;width:100%}
+}
+</style></head>
+<body>
+<footer class="ft">
+  <div class="top">
+    <div class="brand">
+      <svg width="150" height="22" viewBox="0 0 190 28" xmlns="http://www.w3.org/2000/svg" aria-label="CompanyStore.IO"><text x="0" y="21" style="font-family:Manrope,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.5px" fill="#FAFAFA">CompanyStore<tspan fill="#E01E23">.</tspan>IO</text></svg>
+      <p>Branded company stores your team actually loves to shop.</p>
+    </div>
+    <div class="news">
+      <h4>Stay in the loop</h4>
+      <p class="sub">Product updates and merch drops. No spam.</p>
+      <form class="form" onsubmit="return false">
+        <input type="email" placeholder="you@company.com">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="bar">© 2026 CompanyStore.IO — All rights reserved.</div>
+</footer>
+<p class="caption">FTR-008 · Footer Newsletter</p>
+</body></html>

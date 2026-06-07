@@ -1,0 +1,5284 @@
+{
+  "meta": {
+    "title": "CompanyStore.IO Design Registry",
+    "version": "1.1.0",
+    "date": "2026-06-06",
+    "brand": {
+      "palette": {
+        "red": "#E01E23",
+        "black": "#121212",
+        "grey": "#AFAFAF",
+        "offwhite": "#FAFAFA",
+        "faded_red": "#FDF2F2"
+      },
+      "font": "Manrope",
+      "logo_variants": [
+        "black-red",
+        "white",
+        "all-red"
+      ]
+    },
+    "total_codes": 255,
+    "categories": [
+      {
+        "code": "TYP",
+        "label": "Typography"
+      },
+      {
+        "code": "SPC",
+        "label": "Spacing"
+      },
+      {
+        "code": "LAY",
+        "label": "Layouts"
+      },
+      {
+        "code": "HRO",
+        "label": "Heroes"
+      },
+      {
+        "code": "NAV",
+        "label": "Navigation"
+      },
+      {
+        "code": "CRD",
+        "label": "Cards"
+      },
+      {
+        "code": "BTN",
+        "label": "Buttons"
+      },
+      {
+        "code": "FRM",
+        "label": "Forms"
+      },
+      {
+        "code": "DAT",
+        "label": "Data Display"
+      },
+      {
+        "code": "MOD",
+        "label": "Modals & Overlays"
+      },
+      {
+        "code": "ANM",
+        "label": "Animations"
+      },
+      {
+        "code": "MET",
+        "label": "Widgets"
+      },
+      {
+        "code": "ICN",
+        "label": "Icons"
+      },
+      {
+        "code": "FTR",
+        "label": "Footers"
+      },
+      {
+        "code": "SCT",
+        "label": "Sections"
+      }
+    ],
+    "libs": [
+      "Brand",
+      "HyperUI",
+      "Flowbite",
+      "Metro UI",
+      "Lax.js",
+      "Flowbite Icons"
+    ],
+    "native": true
+  },
+  "themes": [
+    {
+      "code": "T-NOIR",
+      "name": "Noir",
+      "mode": "dark",
+      "bg": "#121212",
+      "heading": "#FAFAFA",
+      "body": "#FAFAFA",
+      "accent": "#E01E23",
+      "muted": "#AFAFAF",
+      "faded": "#FDF2F2",
+      "logo": "white",
+      "font": "Manrope",
+      "desc": "Dark background, white text, red accents. Use for high-impact hero slides and hero sections."
+    },
+    {
+      "code": "T-BLANC",
+      "name": "Blanc",
+      "mode": "light",
+      "bg": "#FAFAFA",
+      "heading": "#121212",
+      "body": "#121212",
+      "accent": "#E01E23",
+      "muted": "#AFAFAF",
+      "faded": "#FDF2F2",
+      "logo": "black-red",
+      "font": "Manrope",
+      "desc": "White background, black headings, red accents. Default theme for corporate documents and decks."
+    },
+    {
+      "code": "T-EMBER",
+      "name": "Ember",
+      "mode": "split",
+      "bg_hero": "#E01E23",
+      "bg_body": "#FAFAFA",
+      "heading_hero": "#FFFFFF",
+      "heading_body": "#121212",
+      "accent": "#121212",
+      "muted": "#AFAFAF",
+      "logo": "white",
+      "font": "Manrope",
+      "desc": "Red-dominant hero section, white body. High-energy opening, neutral content. Good for event decks."
+    },
+    {
+      "code": "T-ASH",
+      "name": "Ash",
+      "mode": "minimal",
+      "bg": "#FAFAFA",
+      "heading": "#AFAFAF",
+      "body": "#121212",
+      "accent": "#E01E23",
+      "muted": "#AFAFAF",
+      "logo": "black-red",
+      "font": "Manrope",
+      "desc": "Grey-minimal palette, red CTAs only. Clean, understated. Use for technical or compliance documents."
+    },
+    {
+      "code": "T-FORGE",
+      "name": "Forge",
+      "mode": "split",
+      "bg_left": "#E01E23",
+      "bg_right": "#FAFAFA",
+      "heading_left": "#FFFFFF",
+      "heading_right": "#121212",
+      "accent_left": "#FFFFFF",
+      "accent_right": "#E01E23",
+      "logo": "white",
+      "font": "Manrope",
+      "desc": "Vertical split panel — red left, white right. Strong visual structure for sales decks and one-pagers."
+    }
+  ],
+  "codes": [
+    {
+      "code": "ANM-001",
+      "name": "Fade In",
+      "desc": "Element fades from transparent to visible on scroll enter",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-001.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-002",
+      "name": "Fade Out",
+      "desc": "Element fades out as user scrolls past",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-002.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-003",
+      "name": "Fade In Out",
+      "desc": "Fades in on enter, fades out on exit",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-003.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-004",
+      "name": "Drift Left",
+      "desc": "Slides in from right edge on scroll enter",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-004.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-005",
+      "name": "Drift Right",
+      "desc": "Slides in from left edge on scroll enter",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-005.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-006",
+      "name": "Slide X",
+      "desc": "Horizontal slide — configurable direction",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-006.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-007",
+      "name": "Slide Y",
+      "desc": "Vertical slide — configurable offset",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-007.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-008",
+      "name": "Zoom In",
+      "desc": "Scales up from small to full size on scroll",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-008.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-009",
+      "name": "Zoom Out",
+      "desc": "Scales down from large to normal on scroll",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-009.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-010",
+      "name": "Spin",
+      "desc": "Element rotates continuously as user scrolls",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-010.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-011",
+      "name": "Spin In",
+      "desc": "Spins into view from rotated state",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-011.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-012",
+      "name": "Spin Out",
+      "desc": "Spins out of view as user scrolls past",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-012.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-013",
+      "name": "Blur In",
+      "desc": "Blurs from clear to sharp on scroll",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-013.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-014",
+      "name": "Blur Out",
+      "desc": "Blurs out as user scrolls past",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-014.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-015",
+      "name": "Flip X",
+      "desc": "Horizontal flip on scroll entry",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-015.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-016",
+      "name": "Flip Y",
+      "desc": "Vertical flip on scroll entry",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-016.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-017",
+      "name": "Jelly",
+      "desc": "Elastic bounce on scroll entry",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-017.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-018",
+      "name": "Lazy Parallax",
+      "desc": "Slow drift background parallax effect",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-018.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-019",
+      "name": "Eager Parallax",
+      "desc": "Fast drift foreground parallax effect",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-019.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-020",
+      "name": "Shake",
+      "desc": "Horizontal shake on scroll entry",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-020.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-021",
+      "name": "Stagger Fade",
+      "desc": "Sequential fade-in for card grids — each card delayed",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-021.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-022",
+      "name": "Hero Drift Right",
+      "desc": "Hero headline drifts in from left + fades — standard hero entrance",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-022.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-023",
+      "name": "Section Reveal",
+      "desc": "Full section fades in as it enters viewport — default section entrance",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-023.html"
+        ]
+      }
+    },
+    {
+      "code": "ANM-024",
+      "name": "Parallax Background",
+      "desc": "Background layer drifts slower than scroll — depth effect",
+      "category": "ANM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Lax.js",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ANM-024.html"
+        ]
+      }
+    },
+    {
+      "code": "BTN-001",
+      "name": "Primary Red",
+      "desc": "Filled red button — white label, hover darken",
+      "category": "BTN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/BTN-001.html"
+        ]
+      }
+    },
+    {
+      "code": "BTN-002",
+      "name": "Primary Dark",
+      "desc": "Filled black button — white label",
+      "category": "BTN",
+      "themes": [
+        "Noir",
+        "Blanc"
+      ],
+      "themesLabel": "Noir, Blanc",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/BTN-002.html"
+        ]
+      }
+    },
+    {
+      "code": "BTN-003",
+      "name": "Secondary Outline Red",
+      "desc": "Red border, red text, transparent fill",
+      "category": "BTN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/BTN-003.html"
+        ]
+      }
+    },
+    {
+      "code": "BTN-004",
+      "name": "Secondary Outline Dark",
+      "desc": "Dark border, dark text, transparent fill",
+      "category": "BTN",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/BTN-004.html"
+        ]
+      }
+    },
+    {
+      "code": "BTN-005",
+      "name": "Ghost White",
+      "desc": "No border, white text — for dark bg use",
+      "category": "BTN",
+      "themes": [
+        "Noir",
+        "Ember",
+        "Forge"
+      ],
+      "themesLabel": "Noir, Ember, Forge",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/BTN-005.html"
+        ]
+      }
+    },
+    {
+      "code": "BTN-006",
+      "name": "Ghost Dark",
+      "desc": "No border, dark text — for light bg use",
+      "category": "BTN",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/BTN-006.html"
+        ]
+      }
+    },
+    {
+      "code": "BTN-007",
+      "name": "Icon Left",
+      "desc": "Button with left icon + label",
+      "category": "BTN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/BTN-007.html"
+        ]
+      }
+    },
+    {
+      "code": "BTN-008",
+      "name": "Icon Right",
+      "desc": "Button with label + right arrow icon",
+      "category": "BTN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/BTN-008.html"
+        ]
+      }
+    },
+    {
+      "code": "BTN-009",
+      "name": "Icon Only",
+      "desc": "Square icon-only button, tooltip on hover",
+      "category": "BTN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/BTN-009.html"
+        ]
+      }
+    },
+    {
+      "code": "BTN-010",
+      "name": "Button Group",
+      "desc": "3-button inline group, border-shared",
+      "category": "BTN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/BTN-010.html"
+        ]
+      }
+    },
+    {
+      "code": "BTN-011",
+      "name": "Pill Button",
+      "desc": "Full-radius CTA pill — primary red",
+      "category": "BTN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/BTN-011.html"
+        ]
+      }
+    },
+    {
+      "code": "BTN-012",
+      "name": "Loading Button",
+      "desc": "Button with spinner state",
+      "category": "BTN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/BTN-012.html"
+        ]
+      }
+    },
+    {
+      "code": "BTN-013",
+      "name": "Destructive",
+      "desc": "Red-tinted danger button for delete actions",
+      "category": "BTN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/BTN-013.html"
+        ]
+      }
+    },
+    {
+      "code": "BTN-014",
+      "name": "Disabled State",
+      "desc": "Greyed-out disabled button style",
+      "category": "BTN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/BTN-014.html"
+        ]
+      }
+    },
+    {
+      "code": "BTN-015",
+      "name": "Full Width",
+      "desc": "100% width block button for mobile/form CTAs",
+      "category": "BTN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/BTN-015.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-001",
+      "name": "Basic Content Card",
+      "desc": "White card, border, shadow, title + body + CTA",
+      "category": "CRD",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-001.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-002",
+      "name": "Dark Content Card",
+      "desc": "Dark card, white text, title + body + CTA",
+      "category": "CRD",
+      "themes": [
+        "Noir"
+      ],
+      "themesLabel": "Noir",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-002.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-003",
+      "name": "Image Top Card",
+      "desc": "Card with image header, text body, CTA",
+      "category": "CRD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-003.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-004",
+      "name": "Image Left Card",
+      "desc": "Horizontal card — image left, text right",
+      "category": "CRD",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-004.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-005",
+      "name": "Blog Card",
+      "desc": "Blog post card — image, category, title, excerpt, date, author",
+      "category": "CRD",
+      "themes": [
+        "Blanc"
+      ],
+      "themesLabel": "Blanc",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-005.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-006",
+      "name": "Product Card",
+      "desc": "E-commerce product — image, name, price, add-to-cart",
+      "category": "CRD",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-006.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-007",
+      "name": "Stat Card",
+      "desc": "KPI card — large number, label, trend indicator",
+      "category": "CRD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-007.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-008",
+      "name": "Icon Feature Card",
+      "desc": "Icon top, heading, description",
+      "category": "CRD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-008.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-009",
+      "name": "Team Member Card",
+      "desc": "Avatar, name, role, social links",
+      "category": "CRD",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-009.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-010",
+      "name": "Testimonial Card",
+      "desc": "Quote, avatar, name, company",
+      "category": "CRD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-010.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-011",
+      "name": "Pricing Card",
+      "desc": "Price, tier name, feature list, CTA",
+      "category": "CRD",
+      "themes": [
+        "Blanc"
+      ],
+      "themesLabel": "Blanc",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-011.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-012",
+      "name": "Stat Pulse",
+      "desc": "Metro animated counter card — value counts up on enter",
+      "category": "CRD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-012.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-013",
+      "name": "Flip Reveal",
+      "desc": "Two-sided Metro flip card — front teaser, back detail",
+      "category": "CRD",
+      "themes": [
+        "Noir",
+        "Ember",
+        "Forge"
+      ],
+      "themesLabel": "Noir, Ember, Forge",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-013.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-014",
+      "name": "Tile Dark",
+      "desc": "Metro Windows-style dark tile — label, badge count",
+      "category": "CRD",
+      "themes": [
+        "Noir"
+      ],
+      "themesLabel": "Noir",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-014.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-015",
+      "name": "Tile Red",
+      "desc": "Metro Windows-style red tile — white label, icon",
+      "category": "CRD",
+      "themes": [
+        "Ember",
+        "Forge"
+      ],
+      "themesLabel": "Ember, Forge",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-015.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-016",
+      "name": "Gauge Ring",
+      "desc": "Donut chart ring with center value and caption",
+      "category": "CRD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-016.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-017",
+      "name": "Cart Card",
+      "desc": "Shopping cart item — image, name, qty, remove",
+      "category": "CRD",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-017.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-018",
+      "name": "Empty State Card",
+      "desc": "Centered empty state — icon, message, CTA",
+      "category": "CRD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-018.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-019",
+      "name": "Flowbite Card Default",
+      "desc": "Standard Flowbite card with header badge",
+      "category": "CRD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-019.html"
+        ]
+      }
+    },
+    {
+      "code": "CRD-020",
+      "name": "Info Panel",
+      "desc": "Key-value detail panel (Metro) — header bar + row list",
+      "category": "CRD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/CRD-020.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-001",
+      "name": "Table Standard",
+      "desc": "Basic data table — striped rows, sortable headers",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-001.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-002",
+      "name": "Table with Actions",
+      "desc": "Table with row action buttons (edit, delete)",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-002.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-003",
+      "name": "Table Compact",
+      "desc": "Dense table for dashboards — smaller row height",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc"
+      ],
+      "themesLabel": "Noir, Blanc",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-003.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-004",
+      "name": "Details List",
+      "desc": "Key-value detail list — 2-col definition layout",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-004.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-005",
+      "name": "Stats Row 3",
+      "desc": "3 KPI stats in a horizontal row",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-005.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-006",
+      "name": "Stats Row 4",
+      "desc": "4 KPI stats in a horizontal row",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-006.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-007",
+      "name": "Stats Row 5",
+      "desc": "5 KPI stats — compact",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-007.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-008",
+      "name": "Progress Bar",
+      "desc": "Horizontal progress bar with label + %",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-008.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-009",
+      "name": "Progress Ring",
+      "desc": "Circular donut progress indicator",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-009.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-010",
+      "name": "Badge Standard",
+      "desc": "Inline status badge — colour-coded",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-010.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-011",
+      "name": "Badge Pill",
+      "desc": "Rounded pill badge — status indicator",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-011.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-012",
+      "name": "Rating Stars",
+      "desc": "Star rating display (static or interactive)",
+      "category": "DAT",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-012.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-013",
+      "name": "Timeline Vertical",
+      "desc": "Vertical event timeline with dates",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-013.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-014",
+      "name": "Timeline Horizontal",
+      "desc": "Horizontal milestone timeline",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-014.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-015",
+      "name": "Animated Counter",
+      "desc": "Metro count-up number on scroll enter",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-015.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-016",
+      "name": "Countdown Timer",
+      "desc": "Metro live countdown to date",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Ember"
+      ],
+      "themesLabel": "Noir, Ember",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-016.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-017",
+      "name": "Chart Card Bar",
+      "desc": "Bar chart in a card (Flowbite Charts)",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-017.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-018",
+      "name": "Chart Card Line",
+      "desc": "Line/area chart in a card",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-018.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-019",
+      "name": "Chart Card Donut",
+      "desc": "Donut/pie chart in a card",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-019.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-020",
+      "name": "Loader Spinner",
+      "desc": "Circular loading spinner",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-020.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-021",
+      "name": "Skeleton Screen",
+      "desc": "Loading placeholder skeleton",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-021.html"
+        ]
+      }
+    },
+    {
+      "code": "DAT-022",
+      "name": "Indicator Dot",
+      "desc": "Status dot — online/offline/busy",
+      "category": "DAT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite + Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/DAT-022.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-001",
+      "name": "Text Input Standard",
+      "desc": "Bordered text input — label top, helper text below",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-001.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-002",
+      "name": "Text Input Ghost",
+      "desc": "Borderless input, bottom border only",
+      "category": "FRM",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-002.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-003",
+      "name": "Text Input Error",
+      "desc": "Input with red error border + error message",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-003.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-004",
+      "name": "Text Input Success",
+      "desc": "Input with success indicator",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-004.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-005",
+      "name": "Textarea Standard",
+      "desc": "Multi-line text area, resizable",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-005.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-006",
+      "name": "Select Dropdown",
+      "desc": "Native styled select",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-006.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-007",
+      "name": "Search Input",
+      "desc": "Input with search icon left",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-007.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-008",
+      "name": "Checkbox Single",
+      "desc": "Single checkbox with label",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-008.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-009",
+      "name": "Checkbox Group",
+      "desc": "Grouped checkbox list",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-009.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-010",
+      "name": "Radio Group",
+      "desc": "Radio button group — horizontal or vertical",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-010.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-011",
+      "name": "Toggle Switch",
+      "desc": "On/off toggle — red active, grey inactive",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-011.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-012",
+      "name": "Range Slider",
+      "desc": "Horizontal range input",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-012.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-013",
+      "name": "File Upload Drop",
+      "desc": "Drag-and-drop file upload zone",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-013.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-014",
+      "name": "File Upload Button",
+      "desc": "Browse-button file input",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-014.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-015",
+      "name": "Quantity Input",
+      "desc": "Number stepper — +/- buttons with input",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-015.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-016",
+      "name": "Contact Form",
+      "desc": "Full contact form — name, email, message, submit",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-016.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-017",
+      "name": "Login Form",
+      "desc": "Email + password + submit + forgot link",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-017.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-018",
+      "name": "Datepicker",
+      "desc": "Calendar date picker input",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-018.html"
+        ]
+      }
+    },
+    {
+      "code": "FRM-019",
+      "name": "Inline Filter",
+      "desc": "Filter bar with tag checkboxes",
+      "category": "FRM",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FRM-019.html"
+        ]
+      }
+    },
+    {
+      "code": "FTR-001",
+      "name": "Footer Simple Dark",
+      "desc": "Single-row dark footer — logo left, links right, copyright",
+      "category": "FTR",
+      "themes": [
+        "Noir",
+        "Ember",
+        "Forge"
+      ],
+      "themesLabel": "Noir, Ember, Forge",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FTR-001.html"
+        ]
+      }
+    },
+    {
+      "code": "FTR-002",
+      "name": "Footer Simple Light",
+      "desc": "Single-row white footer",
+      "category": "FTR",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FTR-002.html"
+        ]
+      }
+    },
+    {
+      "code": "FTR-003",
+      "name": "Footer 3 Column",
+      "desc": "3-column footer — logo + 2 link columns + copyright row",
+      "category": "FTR",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FTR-003.html"
+        ]
+      }
+    },
+    {
+      "code": "FTR-004",
+      "name": "Footer 4 Column",
+      "desc": "4-column footer — logo + 3 link columns",
+      "category": "FTR",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FTR-004.html"
+        ]
+      }
+    },
+    {
+      "code": "FTR-005",
+      "name": "Footer Minimal",
+      "desc": "Just logo + copyright — ultra clean",
+      "category": "FTR",
+      "themes": [
+        "Ash"
+      ],
+      "themesLabel": "Ash",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FTR-005.html"
+        ]
+      }
+    },
+    {
+      "code": "FTR-006",
+      "name": "Footer Social",
+      "desc": "Footer with social media icon row",
+      "category": "FTR",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FTR-006.html"
+        ]
+      }
+    },
+    {
+      "code": "FTR-007",
+      "name": "Footer Red Strip",
+      "desc": "Red bottom bar — white copyright text",
+      "category": "FTR",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FTR-007.html"
+        ]
+      }
+    },
+    {
+      "code": "FTR-008",
+      "name": "Footer Newsletter",
+      "desc": "Footer with email newsletter sign-up field",
+      "category": "FTR",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/FTR-008.html"
+        ]
+      }
+    },
+    {
+      "code": "HRO-001",
+      "name": "Full Bleed Dark",
+      "desc": "Full-width dark hero, centered headline + subtext + 2 CTAs",
+      "category": "HRO",
+      "themes": [
+        "Noir"
+      ],
+      "themesLabel": "Noir",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/HRO-001.html"
+        ]
+      }
+    },
+    {
+      "code": "HRO-002",
+      "name": "Full Bleed Light",
+      "desc": "Full-width white hero, centered headline + subtext + 2 CTAs",
+      "category": "HRO",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/HRO-002.html"
+        ]
+      }
+    },
+    {
+      "code": "HRO-003",
+      "name": "Split Hero Left",
+      "desc": "Headline + CTA left, image right, 50/50 split",
+      "category": "HRO",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/HRO-003.html"
+        ]
+      }
+    },
+    {
+      "code": "HRO-004",
+      "name": "Split Hero Right",
+      "desc": "Image left, headline + CTA right",
+      "category": "HRO",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/HRO-004.html"
+        ]
+      }
+    },
+    {
+      "code": "HRO-005",
+      "name": "Red Dominant Hero",
+      "desc": "Full red background, white headline, white/dark CTAs",
+      "category": "HRO",
+      "themes": [
+        "Ember",
+        "Forge"
+      ],
+      "themesLabel": "Ember, Forge",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/HRO-005.html"
+        ]
+      }
+    },
+    {
+      "code": "HRO-006",
+      "name": "Announcement Banner",
+      "desc": "Slim horizontal banner — dismissible, red or dark bg",
+      "category": "HRO",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/HRO-006.html"
+        ]
+      }
+    },
+    {
+      "code": "HRO-007",
+      "name": "Stat Banner",
+      "desc": "Full-width section with 3-4 large KPI numbers",
+      "category": "HRO",
+      "themes": [
+        "Noir",
+        "Ember"
+      ],
+      "themesLabel": "Noir, Ember",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/HRO-007.html"
+        ]
+      }
+    },
+    {
+      "code": "HRO-008",
+      "name": "Video Hero",
+      "desc": "Hero with background video + overlay headline",
+      "category": "HRO",
+      "themes": [
+        "Noir"
+      ],
+      "themesLabel": "Noir",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/HRO-008.html"
+        ]
+      }
+    },
+    {
+      "code": "HRO-009",
+      "name": "Gradient Hero",
+      "desc": "Red-to-dark radial gradient hero",
+      "category": "HRO",
+      "themes": [
+        "Noir",
+        "Ember"
+      ],
+      "themesLabel": "Noir, Ember",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/HRO-009.html"
+        ]
+      }
+    },
+    {
+      "code": "HRO-010",
+      "name": "Minimal Hero",
+      "desc": "Clean white hero, no image — just type and CTA",
+      "category": "HRO",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/HRO-010.html"
+        ]
+      }
+    },
+    {
+      "code": "HRO-011",
+      "name": "Logo Cloud Banner",
+      "desc": "Slim section with client/partner logos",
+      "category": "HRO",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/HRO-011.html"
+        ]
+      }
+    },
+    {
+      "code": "HRO-012",
+      "name": "Newsletter Banner",
+      "desc": "Full-width CTA banner with email input",
+      "category": "HRO",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/HRO-012.html"
+        ]
+      }
+    },
+    {
+      "code": "ICN-001",
+      "name": "Icon XS",
+      "desc": "16×16px icon — inline text use",
+      "category": "ICN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite Icons",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ICN-001.html"
+        ]
+      }
+    },
+    {
+      "code": "ICN-002",
+      "name": "Icon SM",
+      "desc": "20×20px icon — buttons, labels",
+      "category": "ICN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite Icons",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ICN-002.html"
+        ]
+      }
+    },
+    {
+      "code": "ICN-003",
+      "name": "Icon MD",
+      "desc": "24×24px icon — standard UI icon size",
+      "category": "ICN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite Icons",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ICN-003.html"
+        ]
+      }
+    },
+    {
+      "code": "ICN-004",
+      "name": "Icon LG",
+      "desc": "32×32px icon — feature icons",
+      "category": "ICN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite Icons",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ICN-004.html"
+        ]
+      }
+    },
+    {
+      "code": "ICN-005",
+      "name": "Icon XL",
+      "desc": "48×48px icon — section icons",
+      "category": "ICN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite Icons",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ICN-005.html"
+        ]
+      }
+    },
+    {
+      "code": "ICN-006",
+      "name": "Icon 2XL",
+      "desc": "64×64px icon — hero/hero-feature icons",
+      "category": "ICN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite Icons",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ICN-006.html"
+        ]
+      }
+    },
+    {
+      "code": "ICN-007",
+      "name": "Icon Red",
+      "desc": "Icon in #E01E23 — active/accent state",
+      "category": "ICN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite Icons",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ICN-007.html"
+        ]
+      }
+    },
+    {
+      "code": "ICN-008",
+      "name": "Icon Dark",
+      "desc": "Icon in #121212 — primary state",
+      "category": "ICN",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "Flowbite Icons",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ICN-008.html"
+        ]
+      }
+    },
+    {
+      "code": "ICN-009",
+      "name": "Icon White",
+      "desc": "Icon in #FAFAFA — on dark backgrounds",
+      "category": "ICN",
+      "themes": [
+        "Noir",
+        "Ember",
+        "Forge"
+      ],
+      "themesLabel": "Noir, Ember, Forge",
+      "provenance": "Flowbite Icons",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ICN-009.html"
+        ]
+      }
+    },
+    {
+      "code": "ICN-010",
+      "name": "Icon Grey",
+      "desc": "Icon in #AFAFAF — secondary/muted state",
+      "category": "ICN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite Icons",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ICN-010.html"
+        ]
+      }
+    },
+    {
+      "code": "ICN-011",
+      "name": "Icon in Circle Dark",
+      "desc": "Icon centred in dark circle bg",
+      "category": "ICN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite Icons",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ICN-011.html"
+        ]
+      }
+    },
+    {
+      "code": "ICN-012",
+      "name": "Icon in Circle Red",
+      "desc": "Icon centred in red circle bg",
+      "category": "ICN",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite Icons",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ICN-012.html"
+        ]
+      }
+    },
+    {
+      "code": "ICN-013",
+      "name": "Icon in Circle Light",
+      "desc": "Icon centred in #FDF2F2 circle bg",
+      "category": "ICN",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "Flowbite Icons",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/ICN-013.html"
+        ]
+      }
+    },
+    {
+      "code": "LAY-001",
+      "name": "Single Column",
+      "desc": "Full-width single-column content container, max 800px",
+      "category": "LAY",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/LAY-001.html"
+        ]
+      }
+    },
+    {
+      "code": "LAY-002",
+      "name": "Two Column Equal",
+      "desc": "50/50 grid, gap-8, responsive collapse",
+      "category": "LAY",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/LAY-002.html"
+        ]
+      }
+    },
+    {
+      "code": "LAY-003",
+      "name": "Two Column Wide Left",
+      "desc": "2/3 + 1/3 grid — main content left, sidebar right",
+      "category": "LAY",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/LAY-003.html"
+        ]
+      }
+    },
+    {
+      "code": "LAY-004",
+      "name": "Two Column Wide Right",
+      "desc": "1/3 + 2/3 grid — sidebar left, main content right",
+      "category": "LAY",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/LAY-004.html"
+        ]
+      }
+    },
+    {
+      "code": "LAY-005",
+      "name": "Three Column Equal",
+      "desc": "3-col equal-width grid, responsive 1-col on mobile",
+      "category": "LAY",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/LAY-005.html"
+        ]
+      }
+    },
+    {
+      "code": "LAY-006",
+      "name": "Four Column Grid",
+      "desc": "4-col grid for card arrays and icon grids",
+      "category": "LAY",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/LAY-006.html"
+        ]
+      }
+    },
+    {
+      "code": "LAY-007",
+      "name": "Split Canvas",
+      "desc": "Full-height two-panel split — color left, content right (Forge base)",
+      "category": "LAY",
+      "themes": [
+        "Forge"
+      ],
+      "themesLabel": "Forge",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/LAY-007.html"
+        ]
+      }
+    },
+    {
+      "code": "LAY-008",
+      "name": "Feature Grid 2x2",
+      "desc": "2-row × 2-col feature grid with icon + text",
+      "category": "LAY",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/LAY-008.html"
+        ]
+      }
+    },
+    {
+      "code": "LAY-009",
+      "name": "Feature Grid 3x2",
+      "desc": "3-col × 2-row feature grid",
+      "category": "LAY",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/LAY-009.html"
+        ]
+      }
+    },
+    {
+      "code": "LAY-010",
+      "name": "Centered Hero",
+      "desc": "Full-width centered hero with headline + CTA stack",
+      "category": "LAY",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/LAY-010.html"
+        ]
+      }
+    },
+    {
+      "code": "LAY-011",
+      "name": "Masonry Grid",
+      "desc": "Variable-height card masonry, 3 columns",
+      "category": "LAY",
+      "themes": [
+        "Blanc"
+      ],
+      "themesLabel": "Blanc",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/LAY-011.html"
+        ]
+      }
+    },
+    {
+      "code": "LAY-012",
+      "name": "Stats Row",
+      "desc": "Horizontal stats bar — 3-5 KPI blocks in a row",
+      "category": "LAY",
+      "themes": [
+        "Noir",
+        "Ember"
+      ],
+      "themesLabel": "Noir, Ember",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/LAY-012.html"
+        ]
+      }
+    },
+    {
+      "code": "LAY-013",
+      "name": "Divider Section",
+      "desc": "Horizontal divider with optional label, full width",
+      "category": "LAY",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/LAY-013.html"
+        ]
+      }
+    },
+    {
+      "code": "LAY-014",
+      "name": "Sticky Sidebar",
+      "desc": "Left sticky nav + right scrolling content",
+      "category": "LAY",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/LAY-014.html"
+        ]
+      }
+    },
+    {
+      "code": "LAY-015",
+      "name": "Dashboard Grid",
+      "desc": "Mixed-size tile grid — full and half-width tiles",
+      "category": "LAY",
+      "themes": [
+        "Noir",
+        "Blanc"
+      ],
+      "themesLabel": "Noir, Blanc",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/LAY-015.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-001",
+      "name": "Dashboard Tile Grid",
+      "desc": "Windows-style tile dashboard grid — 4x and 2x tiles",
+      "category": "MET",
+      "themes": [
+        "Noir",
+        "Blanc"
+      ],
+      "themesLabel": "Noir, Blanc",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-001.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-002",
+      "name": "Analog Clock",
+      "desc": "SVG analog clock widget",
+      "category": "MET",
+      "themes": [
+        "Noir"
+      ],
+      "themesLabel": "Noir",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-002.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-003",
+      "name": "Countdown Block",
+      "desc": "Live countdown to date — days/hours/minutes/seconds",
+      "category": "MET",
+      "themes": [
+        "Noir",
+        "Ember"
+      ],
+      "themesLabel": "Noir, Ember",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-003.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-004",
+      "name": "Image Compare",
+      "desc": "Before/after image slider",
+      "category": "MET",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-004.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-005",
+      "name": "Image Magnifier",
+      "desc": "Hover-to-zoom image magnifier",
+      "category": "MET",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-005.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-006",
+      "name": "Gauge Arc",
+      "desc": "Arc gauge — value from 0-100 with label",
+      "category": "MET",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-006.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-007",
+      "name": "Calendar Widget",
+      "desc": "Month calendar with date selection",
+      "category": "MET",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-007.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-008",
+      "name": "Tree View",
+      "desc": "Collapsible tree/hierarchy list",
+      "category": "MET",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-008.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-009",
+      "name": "Data Grid",
+      "desc": "Full-featured sortable/filterable data grid",
+      "category": "MET",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-009.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-010",
+      "name": "Accordion Metro",
+      "desc": "Metro-styled accordion/collapse panel",
+      "category": "MET",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-010.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-011",
+      "name": "Ribbon",
+      "desc": "Diagonal corner ribbon label (e.g. 'New', 'Hot')",
+      "category": "MET",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-011.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-012",
+      "name": "Chips/Tags",
+      "desc": "Tag/chip input with add/remove",
+      "category": "MET",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-012.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-013",
+      "name": "Keypad",
+      "desc": "Numeric keypad input",
+      "category": "MET",
+      "themes": [
+        "Noir"
+      ],
+      "themesLabel": "Noir",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-013.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-014",
+      "name": "QR Code",
+      "desc": "Inline QR code generator",
+      "category": "MET",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-014.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-015",
+      "name": "Info Box",
+      "desc": "Coloured info box with icon — Metro alert style",
+      "category": "MET",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-015.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-016",
+      "name": "Gradient Box",
+      "desc": "Gradient background card with text overlay",
+      "category": "MET",
+      "themes": [
+        "Noir",
+        "Ember",
+        "Forge"
+      ],
+      "themesLabel": "Noir, Ember, Forge",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-016.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-017",
+      "name": "Hover Box",
+      "desc": "Card that reveals content on hover",
+      "category": "MET",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-017.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-018",
+      "name": "Scroll Back",
+      "desc": "Scroll-to-top button, appears on scroll",
+      "category": "MET",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-018.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-019",
+      "name": "Chat Bubbles",
+      "desc": "Chat message bubble thread",
+      "category": "MET",
+      "themes": [
+        "Noir",
+        "Blanc"
+      ],
+      "themesLabel": "Noir, Blanc",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-019.html"
+        ]
+      }
+    },
+    {
+      "code": "MET-020",
+      "name": "Color Picker",
+      "desc": "Inline color picker widget",
+      "category": "MET",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Metro UI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MET-020.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-001",
+      "name": "Modal Standard",
+      "desc": "Centered modal — header, body, footer with actions",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-001.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-002",
+      "name": "Modal Small",
+      "desc": "Compact confirmation modal",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-002.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-003",
+      "name": "Modal Large",
+      "desc": "Full-page-height modal for complex forms",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-003.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-004",
+      "name": "Drawer Right",
+      "desc": "Slide-in panel from right — nav or detail view",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-004.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-005",
+      "name": "Drawer Left",
+      "desc": "Slide-in panel from left — mobile nav",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-005.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-006",
+      "name": "Drawer Bottom",
+      "desc": "Bottom sheet — mobile-friendly",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-006.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-007",
+      "name": "Toast Success",
+      "desc": "Green (mapped to neutral) success toast notification",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-007.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-008",
+      "name": "Toast Error",
+      "desc": "Red error toast notification",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-008.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-009",
+      "name": "Toast Info",
+      "desc": "Neutral info toast",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-009.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-010",
+      "name": "Alert Banner Success",
+      "desc": "Inline alert banner — success state",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-010.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-011",
+      "name": "Alert Banner Error",
+      "desc": "Inline alert banner — error/danger state",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-011.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-012",
+      "name": "Alert Banner Info",
+      "desc": "Inline alert banner — informational",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-012.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-013",
+      "name": "Popover",
+      "desc": "Floating content box on click/hover",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-013.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-014",
+      "name": "Tooltip Standard",
+      "desc": "Hover tooltip — dark bg, white text",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-014.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-015",
+      "name": "Dropdown Menu",
+      "desc": "Action dropdown with icon list items",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-015.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-016",
+      "name": "Context Menu",
+      "desc": "Right-click context menu",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-016.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-017",
+      "name": "Lightbox",
+      "desc": "Image lightbox overlay — zoom on click",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-017.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-018",
+      "name": "Metro Dialog",
+      "desc": "Metro UI modal dialog with title bar",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc"
+      ],
+      "themesLabel": "Noir, Blanc",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-018.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-019",
+      "name": "Notify Toast",
+      "desc": "Metro UI animated notification",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-019.html"
+        ]
+      }
+    },
+    {
+      "code": "MOD-020",
+      "name": "Speed Dial",
+      "desc": "FAB speed dial — icon expands to action list",
+      "category": "MOD",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Flowbite + HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/MOD-020.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-001",
+      "name": "Top Bar Dark",
+      "desc": "Dark sticky navbar — logo left, links center, CTA right",
+      "category": "NAV",
+      "themes": [
+        "Noir"
+      ],
+      "themesLabel": "Noir",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-001.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-002",
+      "name": "Top Bar Light",
+      "desc": "White sticky navbar — logo left, links right",
+      "category": "NAV",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-002.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-003",
+      "name": "Top Bar Red",
+      "desc": "Red navbar — white logo + white nav links",
+      "category": "NAV",
+      "themes": [
+        "Ember",
+        "Forge"
+      ],
+      "themesLabel": "Ember, Forge",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-003.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-004",
+      "name": "Mega Menu",
+      "desc": "Full-width dropdown navbar with categorized links",
+      "category": "NAV",
+      "themes": [
+        "Blanc"
+      ],
+      "themesLabel": "Blanc",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-004.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-005",
+      "name": "Side Nav Dark",
+      "desc": "Left sidebar nav, collapsible, dark bg",
+      "category": "NAV",
+      "themes": [
+        "Noir"
+      ],
+      "themesLabel": "Noir",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-005.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-006",
+      "name": "Side Nav Light",
+      "desc": "Left sidebar nav, collapsible, white bg",
+      "category": "NAV",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-006.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-007",
+      "name": "Breadcrumb Standard",
+      "desc": "Slash-separated breadcrumb trail",
+      "category": "NAV",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-007.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-008",
+      "name": "Breadcrumb Chevron",
+      "desc": "Chevron-separated breadcrumb",
+      "category": "NAV",
+      "themes": [
+        "Blanc"
+      ],
+      "themesLabel": "Blanc",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-008.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-009",
+      "name": "Tab Bar Underline",
+      "desc": "Underline-style tabs, red active state",
+      "category": "NAV",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-009.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-010",
+      "name": "Tab Bar Pill",
+      "desc": "Pill/chip tabs, filled active state",
+      "category": "NAV",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-010.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-011",
+      "name": "Pagination Standard",
+      "desc": "Numbered page nav with prev/next",
+      "category": "NAV",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-011.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-012",
+      "name": "Stepper Horizontal",
+      "desc": "Step indicator bar — numbered steps with status",
+      "category": "NAV",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-012.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-013",
+      "name": "Stepper Vertical",
+      "desc": "Vertical step list with status markers",
+      "category": "NAV",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-013.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-014",
+      "name": "Dropdown Standard",
+      "desc": "Click-triggered dropdown menu",
+      "category": "NAV",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-014.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-015",
+      "name": "Dropdown Hover",
+      "desc": "Hover-triggered dropdown menu",
+      "category": "NAV",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-015.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-016",
+      "name": "Vertical Menu",
+      "desc": "Full vertical link list, icon + label",
+      "category": "NAV",
+      "themes": [
+        "Noir",
+        "Blanc"
+      ],
+      "themesLabel": "Noir, Blanc",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-016.html"
+        ]
+      }
+    },
+    {
+      "code": "NAV-017",
+      "name": "Side Menu Compact",
+      "desc": "Compact icon-only sidebar nav",
+      "category": "NAV",
+      "themes": [
+        "Noir"
+      ],
+      "themesLabel": "Noir",
+      "provenance": "HyperUI + Flowbite",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/NAV-017.html"
+        ]
+      }
+    },
+    {
+      "code": "SCT-001",
+      "name": "Feature Grid Section",
+      "desc": "Section with heading + 3-6 icon feature cards",
+      "category": "SCT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SCT-001.html"
+        ]
+      }
+    },
+    {
+      "code": "SCT-002",
+      "name": "Testimonials Section",
+      "desc": "Section with 3 testimonial cards in a grid",
+      "category": "SCT",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SCT-002.html"
+        ]
+      }
+    },
+    {
+      "code": "SCT-003",
+      "name": "Pricing Section",
+      "desc": "2-3 pricing tier cards with feature lists",
+      "category": "SCT",
+      "themes": [
+        "Blanc"
+      ],
+      "themesLabel": "Blanc",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SCT-003.html"
+        ]
+      }
+    },
+    {
+      "code": "SCT-004",
+      "name": "FAQ Accordion",
+      "desc": "Section with collapsible FAQ items",
+      "category": "SCT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SCT-004.html"
+        ]
+      }
+    },
+    {
+      "code": "SCT-005",
+      "name": "Team Grid",
+      "desc": "Section with team member cards",
+      "category": "SCT",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SCT-005.html"
+        ]
+      }
+    },
+    {
+      "code": "SCT-006",
+      "name": "CTA Banner Section",
+      "desc": "Full-width CTA — headline + subtext + button",
+      "category": "SCT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SCT-006.html"
+        ]
+      }
+    },
+    {
+      "code": "SCT-007",
+      "name": "Blog Grid",
+      "desc": "3-column blog post card grid",
+      "category": "SCT",
+      "themes": [
+        "Blanc"
+      ],
+      "themesLabel": "Blanc",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SCT-007.html"
+        ]
+      }
+    },
+    {
+      "code": "SCT-008",
+      "name": "Stats Section",
+      "desc": "Dark section with 3-5 large KPI stats",
+      "category": "SCT",
+      "themes": [
+        "Noir",
+        "Ember"
+      ],
+      "themesLabel": "Noir, Ember",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SCT-008.html"
+        ]
+      }
+    },
+    {
+      "code": "SCT-009",
+      "name": "Logo Cloud Section",
+      "desc": "Partner/client logo grid",
+      "category": "SCT",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SCT-009.html"
+        ]
+      }
+    },
+    {
+      "code": "SCT-010",
+      "name": "Gallery Grid",
+      "desc": "Image gallery — 3-col masonry or uniform grid",
+      "category": "SCT",
+      "themes": [
+        "Blanc"
+      ],
+      "themesLabel": "Blanc",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SCT-010.html"
+        ]
+      }
+    },
+    {
+      "code": "SCT-011",
+      "name": "Product Grid",
+      "desc": "E-commerce product card grid, 3-4 columns",
+      "category": "SCT",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SCT-011.html"
+        ]
+      }
+    },
+    {
+      "code": "SCT-012",
+      "name": "Poll Section",
+      "desc": "Interactive voting/poll block",
+      "category": "SCT",
+      "themes": [
+        "Blanc"
+      ],
+      "themesLabel": "Blanc",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SCT-012.html"
+        ]
+      }
+    },
+    {
+      "code": "SCT-013",
+      "name": "Timeline Section",
+      "desc": "Chronological timeline with milestones",
+      "category": "SCT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SCT-013.html"
+        ]
+      }
+    },
+    {
+      "code": "SCT-014",
+      "name": "Content + Image Left",
+      "desc": "Text content block with image on the left",
+      "category": "SCT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SCT-014.html"
+        ]
+      }
+    },
+    {
+      "code": "SCT-015",
+      "name": "Content + Image Right",
+      "desc": "Text content block with image on the right",
+      "category": "SCT",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "HyperUI",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SCT-015.html"
+        ]
+      }
+    },
+    {
+      "code": "SPC-001",
+      "name": "Micro",
+      "desc": "4px — icon gap, tight inline spacing",
+      "category": "SPC",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SPC-001.html"
+        ]
+      }
+    },
+    {
+      "code": "SPC-002",
+      "name": "Tiny",
+      "desc": "8px — between label and value, badge padding",
+      "category": "SPC",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SPC-002.html"
+        ]
+      }
+    },
+    {
+      "code": "SPC-003",
+      "name": "Small",
+      "desc": "12px — card inner padding, form field gap",
+      "category": "SPC",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SPC-003.html"
+        ]
+      }
+    },
+    {
+      "code": "SPC-004",
+      "name": "Base",
+      "desc": "16px — default paragraph spacing, grid gap",
+      "category": "SPC",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SPC-004.html"
+        ]
+      }
+    },
+    {
+      "code": "SPC-005",
+      "name": "Medium",
+      "desc": "24px — section row gap, card margin",
+      "category": "SPC",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SPC-005.html"
+        ]
+      }
+    },
+    {
+      "code": "SPC-006",
+      "name": "Large",
+      "desc": "32px — section internal padding",
+      "category": "SPC",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SPC-006.html"
+        ]
+      }
+    },
+    {
+      "code": "SPC-007",
+      "name": "XL",
+      "desc": "48px — section top/bottom padding",
+      "category": "SPC",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SPC-007.html"
+        ]
+      }
+    },
+    {
+      "code": "SPC-008",
+      "name": "2XL",
+      "desc": "64px — hero vertical padding",
+      "category": "SPC",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SPC-008.html"
+        ]
+      }
+    },
+    {
+      "code": "SPC-009",
+      "name": "3XL",
+      "desc": "96px — between major page sections",
+      "category": "SPC",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SPC-009.html"
+        ]
+      }
+    },
+    {
+      "code": "SPC-010",
+      "name": "Page Max",
+      "desc": "1280px — max content width, centered",
+      "category": "SPC",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SPC-010.html"
+        ]
+      }
+    },
+    {
+      "code": "SPC-011",
+      "name": "Content Max",
+      "desc": "800px — max prose/text width",
+      "category": "SPC",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SPC-011.html"
+        ]
+      }
+    },
+    {
+      "code": "SPC-012",
+      "name": "Radius Small",
+      "desc": "4px — inputs, badges",
+      "category": "SPC",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SPC-012.html"
+        ]
+      }
+    },
+    {
+      "code": "SPC-013",
+      "name": "Radius Base",
+      "desc": "8px — cards, buttons",
+      "category": "SPC",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SPC-013.html"
+        ]
+      }
+    },
+    {
+      "code": "SPC-014",
+      "name": "Radius Large",
+      "desc": "16px — panels, modals",
+      "category": "SPC",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SPC-014.html"
+        ]
+      }
+    },
+    {
+      "code": "SPC-015",
+      "name": "Radius Full",
+      "desc": "9999px — pills, toggles",
+      "category": "SPC",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/SPC-015.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-001",
+      "name": "Headline Alpha",
+      "desc": "H1 display — Manrope 800, 64px, -1px tracking",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-001.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-002",
+      "name": "Headline Beta",
+      "desc": "H2 section — Manrope 700, 48px, -0.5px tracking",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-002.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-003",
+      "name": "Headline Gamma",
+      "desc": "H3 subsection — Manrope 600, 36px",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-003.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-004",
+      "name": "Headline Delta",
+      "desc": "H4 card title — Manrope 600, 28px",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-004.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-005",
+      "name": "Headline Epsilon",
+      "desc": "H5 label heading — Manrope 600, 22px",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-005.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-006",
+      "name": "Headline Zeta",
+      "desc": "H6 caption heading — Manrope 500, 18px",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-006.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-007",
+      "name": "Body Regular",
+      "desc": "Body copy — Manrope 400, 16px, 1.6 line-height",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-007.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-008",
+      "name": "Body Large",
+      "desc": "Lead paragraph — Manrope 400, 18px, 1.7 line-height",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-008.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-009",
+      "name": "Body Small",
+      "desc": "Secondary body — Manrope 400, 14px, 1.5 line-height",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-009.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-010",
+      "name": "Label Standard",
+      "desc": "UI label — Manrope 500, 13px, 0.5px tracking, uppercase",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-010.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-011",
+      "name": "Caption",
+      "desc": "Image/chart caption — Manrope 400, 12px, #AFAFAF",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-011.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-012",
+      "name": "Stat Display",
+      "desc": "KPI number — Manrope 800, 72px, #E01E23",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc"
+      ],
+      "themesLabel": "Noir, Blanc",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-012.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-013",
+      "name": "Stat Display Dark",
+      "desc": "KPI number dark bg — Manrope 800, 72px, #FAFAFA",
+      "category": "TYP",
+      "themes": [
+        "Noir"
+      ],
+      "themesLabel": "Noir",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-013.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-014",
+      "name": "Quote Block",
+      "desc": "Pull quote — Manrope 500 italic, 24px, left border #E01E23",
+      "category": "TYP",
+      "themes": [
+        "Blanc",
+        "Ash"
+      ],
+      "themesLabel": "Blanc, Ash",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-014.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-015",
+      "name": "Code Inline",
+      "desc": "Inline code — monospace, 14px, bg #FDF2F2",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-015.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-016",
+      "name": "Nav Link",
+      "desc": "Navigation text — Manrope 500, 15px",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-016.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-017",
+      "name": "Button Label",
+      "desc": "Button text — Manrope 600, 14px, uppercase",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-017.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-018",
+      "name": "Hero Kicker",
+      "desc": "Pre-headline eyebrow — Manrope 600, 12px, uppercase, #E01E23, 1.5px tracking",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-018.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-019",
+      "name": "Footer Copy",
+      "desc": "Footer text — Manrope 400, 13px, #AFAFAF",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-019.html"
+        ]
+      }
+    },
+    {
+      "code": "TYP-020",
+      "name": "Badge Text",
+      "desc": "Badge/chip text — Manrope 700, 11px, uppercase",
+      "category": "TYP",
+      "themes": [
+        "Noir",
+        "Blanc",
+        "Ember",
+        "Ash",
+        "Forge"
+      ],
+      "themesLabel": "All themes",
+      "provenance": "Brand",
+      "preview": {
+        "kind": "native",
+        "files": [
+          "previews/native/TYP-020.html"
+        ]
+      }
+    }
+  ]
+}

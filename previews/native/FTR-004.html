@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.ft{background:#FFFFFF;border:1px solid #E7E7EC;border-radius:16px;padding:40px 40px 24px;box-shadow:0 1px 2px rgba(18,18,18,.05)}
+.cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:36px;padding-bottom:30px}
+.brand p{color:#5A5A60;font-size:14px;margin-top:14px;max-width:240px}
+.col h4{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;margin-bottom:14px}
+.col a{display:block;color:#5A5A60;text-decoration:none;font-weight:600;font-size:14px;margin-bottom:10px;transition:color .15s}
+.col a:hover{color:#E01E23}
+.bar{border-top:1px solid #ECECF0;padding-top:20px;color:#AFAFAF;font-size:13px;font-weight:500}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF}
+@media (max-width:720px){.cols{grid-template-columns:1fr 1fr;gap:28px}.brand{grid-column:1 / -1}}
+@media (max-width:560px){
+  body{padding:16px}
+  .ft{padding:30px 22px 22px}
+  .cols{grid-template-columns:1fr;gap:26px}
+}
+</style></head>
+<body>
+<footer class="ft">
+  <div class="cols">
+    <div class="brand">
+      <svg width="150" height="22" viewBox="0 0 190 28" xmlns="http://www.w3.org/2000/svg" aria-label="CompanyStore.IO"><text x="0" y="21" style="font-family:Manrope,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.5px" fill="#121212">CompanyStore<tspan fill="#E01E23">.</tspan>IO</text></svg>
+      <p>The branded merch platform for modern teams.</p>
+    </div>
+    <div class="col"><h4>Product</h4><a href="#">Storefronts</a><a href="#">Inventory</a><a href="#">Analytics</a><a href="#">Integrations</a></div>
+    <div class="col"><h4>Solutions</h4><a href="#">HR & Onboarding</a><a href="#">Enterprise</a><a href="#">Events</a><a href="#">Marketing</a></div>
+    <div class="col"><h4>Company</h4><a href="#">About</a><a href="#">Careers</a><a href="#">Docs</a><a href="#">Contact</a></div>
+  </div>
+  <div class="bar">© 2026 CompanyStore.IO — All rights reserved.</div>
+</footer>
+<p class="caption">FTR-004 · Footer 4 Column</p>
+</body></html>

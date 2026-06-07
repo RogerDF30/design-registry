@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.dd{position:relative;display:inline-block}
+.trigger{display:inline-flex;align-items:center;gap:9px;background:#FFFFFF;border:1px solid #E7E7EC;border-radius:8px;padding:10px 16px;font-family:inherit;font-weight:600;font-size:14.5px;color:#121212;cursor:pointer;box-shadow:0 1px 2px rgba(18,18,18,.05)}
+.trigger svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;fill:none;transition:transform .2s}
+.menu{position:absolute;left:0;margin-top:8px;background:#FFFFFF;border:1px solid #E7E7EC;border-radius:12px;box-shadow:0 6px 22px rgba(18,18,18,.09);padding:7px;width:230px;opacity:1;visibility:visible;transform:translateY(0);transition:all .18s}
+/* hover behaviour: when not hovered the menu hides; demo defaults to open */
+.dd:not(:hover) .menu{opacity:0;visibility:hidden;transform:translateY(-6px)}
+.dd:not(:hover) .trigger svg{transform:rotate(0)}
+.dd:hover .trigger svg{transform:rotate(180deg)}
+.menu a{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:8px;color:#121212;text-decoration:none;font-weight:600;font-size:14px;transition:background .15s}
+.menu a svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;fill:none;color:#5A5A60}
+.menu a:hover{background:#FDF2F2;color:#E01E23}
+.menu a:hover svg{color:#E01E23}
+.note{display:inline-block;margin-top:14px;font-size:12px;font-weight:600;color:#5A5A60;background:#FDF2F2;border:1px solid #E7E7EC;border-radius:9999px;padding:5px 13px}
+.caption{margin-top:14px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF}
+@media (max-width:560px){body{padding:16px}.menu{width:min(230px,calc(100vw - 32px))}}
+</style></head>
+<body>
+<div class="dd">
+  <button class="trigger">Solutions <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+  <div class="menu">
+    <a href="#"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>HR & Onboarding</a>
+    <a href="#"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>Enterprise</a>
+    <a href="#"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Marketing teams</a>
+    <a href="#"><svg viewBox="0 0 24 24"><path d="M20 7l-9-4-9 4 9 4 9-4z"/><path d="M2 7v10l9 4 9-4V7"/></svg>Events & swag</a>
+  </div>
+</div>
+<div><span class="note">Hover the trigger to open · auto-opens on pointer enter</span></div>
+<p class="caption">NAV-015 · Dropdown Hover (shown open)</p>
+</body></html>

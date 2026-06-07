@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.card{background:#FFFFFF;border:1px solid #E7E7EC;border-radius:14px;padding:22px 24px;box-shadow:0 1px 2px rgba(18,18,18,.05);max-width:720px}
+.pg{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+@media (max-width:560px){body{padding:16px}.card{padding:18px}}
+.pg a,.pg span{min-width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;padding:0 12px;border-radius:8px;font-weight:600;font-size:14.5px;color:#5A5A60;text-decoration:none;border:1px solid #E7E7EC;background:#FFFFFF;transition:all .15s}
+.pg a:hover{border-color:#AFAFAF;color:#121212}
+.pg .current{background:#E01E23;border-color:#E01E23;color:#FFFFFF}
+.pg .nav-btn{gap:6px}
+.pg .nav-btn svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.pg .dots{border:none;color:#AFAFAF}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF}
+</style></head>
+<body>
+<div class="card">
+  <nav class="pg">
+    <a href="#" class="nav-btn"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>Prev</a>
+    <a href="#">1</a>
+    <span class="current">2</span>
+    <a href="#">3</a>
+    <a href="#">4</a>
+    <span class="dots">…</span>
+    <a href="#">12</a>
+    <a href="#" class="nav-btn">Next<svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></a>
+  </nav>
+</div>
+<p class="caption">NAV-011 · Pagination Standard</p>
+</body></html>

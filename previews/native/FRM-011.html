@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;max-width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:20px;padding-right:20px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:36px 40px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:420px}
+.lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;margin-bottom:18px}
+.row{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.row + .row{border-top:1px solid #ECECF0}
+.txt{font-size:15px;font-weight:600;color:#121212}
+.sw{width:48px;height:28px;border-radius:9999px;background:#AFAFAF;position:relative;transition:background .2s;flex:none}
+.sw.on{background:#E01E23}
+.sw i{position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#FFF;box-shadow:0 1px 2px rgba(18,18,18,.2);transition:left .2s}
+.sw.on i{left:23px}
+.state{font-size:13px;font-weight:600;color:#AFAFAF;margin-left:12px;width:30px}
+.row.on .state{color:#E01E23}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+.flex{display:flex;align-items:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <span class="lbl">Notifications</span>
+    <div class="row on"><span class="txt">Order status emails</span><span class="flex"><span class="sw on"><i></i></span><span class="state">On</span></span></div>
+    <div class="row"><span class="txt">Marketing newsletter</span><span class="flex"><span class="sw"><i></i></span><span class="state">Off</span></span></div>
+  </div>
+  <p class="caption">FRM-011 · Toggle Switch</p>
+  </div>
+</div>
+</body></html>

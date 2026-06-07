@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.schem{background:#fff;border:1px solid #E7E7EC;border-radius:16px;padding:32px}
+.head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:24px}
+.head h3{font-size:20px;font-weight:800;letter-spacing:-.3px}
+.head .meta{font-size:12px;font-weight:600;color:#AFAFAF;font-family:ui-monospace,monospace}
+.stage{background:#FAFAFA;border:1px dashed #E7E7EC;border-radius:12px;padding:40px 28px;display:flex;flex-direction:column;gap:48px}
+.blk{height:60px;border-radius:8px;background:#ECECF0;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#5A5A60}
+.divider{display:flex;align-items:center;gap:18px}
+.divider .line{flex:1;height:2px;background:#E7E7EC}
+.divider .lbl{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#E01E23;white-space:nowrap}
+.plain{display:flex;align-items:center}
+.plain .line{flex:1;height:2px;background:#E7E7EC}
+.note{margin-top:26px;text-align:center;font-size:12px;font-weight:600;color:#AFAFAF}
+@media (max-width:560px){body{padding:16px}.schem{padding:22px}.stage{padding:32px 18px;gap:36px}}
+</style></head>
+<body>
+<div class="schem">
+  <div class="head"><h3>Divider Section</h3><span class="meta">hr · optional center label</span></div>
+  <div class="stage">
+    <div class="blk">Section above</div>
+    <div class="divider"><span class="line"></span><span class="lbl">Or continue</span><span class="line"></span></div>
+    <div class="blk">Section between</div>
+    <div class="plain"><span class="line"></span></div>
+    <div class="blk">Section below</div>
+  </div>
+  <div class="note">Horizontal divider — plain rule or centered label variant</div>
+</div>
+</body></html>

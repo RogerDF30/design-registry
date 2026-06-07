@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.wrap{width:100%;max-width:320px}
+@media (max-width:560px){body{padding:16px}}
+.fld{width:100%;font-family:inherit;font-size:15px;font-weight:600;color:#121212;background:#FFF;border:1.5px solid #E01E23;border-radius:8px;padding:13px 14px;outline:none;box-shadow:0 0 0 3px rgba(224,30,35,.15);display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.fld svg{width:18px;height:18px;color:#E01E23}
+.pop{background:#FFF;border:1px solid #E7E7EC;border-radius:14px;padding:18px;box-shadow:0 6px 22px rgba(18,18,18,.09)}
+.cal-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.mon{font-size:15px;font-weight:800}
+.nav{display:flex;gap:6px}
+.nav button{width:30px;height:30px;border-radius:7px;border:1px solid #E7E7EC;background:#FFF;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#5A5A60}
+.nav button:hover{border-color:#E01E23;color:#E01E23}
+.nav svg{width:16px;height:16px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.dow{font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center;padding:6px 0}
+.d{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#121212;border-radius:8px;cursor:pointer}
+.d:hover{background:#FDF2F2}
+.d.mut{color:#D5D5DA}
+.d.sel{background:#E01E23;color:#FFF}
+.d.today{box-shadow:inset 0 0 0 1.5px #E7E7EC}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div class="wrap">
+    <div class="fld"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>June 18, 2026</div>
+    <div class="pop">
+      <div class="cal-h">
+        <span class="mon">June 2026</span>
+        <div class="nav">
+          <button><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+          <button><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
+        </div>
+      </div>
+      <div class="grid">
+        <span class="dow">S</span><span class="dow">M</span><span class="dow">T</span><span class="dow">W</span><span class="dow">T</span><span class="dow">F</span><span class="dow">S</span>
+        <span class="d mut">31</span><span class="d">1</span><span class="d">2</span><span class="d">3</span><span class="d">4</span><span class="d">5</span><span class="d today">6</span>
+        <span class="d">7</span><span class="d">8</span><span class="d">9</span><span class="d">10</span><span class="d">11</span><span class="d">12</span><span class="d">13</span>
+        <span class="d">14</span><span class="d">15</span><span class="d">16</span><span class="d">17</span><span class="d sel">18</span><span class="d">19</span><span class="d">20</span>
+        <span class="d">21</span><span class="d">22</span><span class="d">23</span><span class="d">24</span><span class="d">25</span><span class="d">26</span><span class="d">27</span>
+        <span class="d">28</span><span class="d">29</span><span class="d">30</span><span class="d mut">1</span><span class="d mut">2</span><span class="d mut">3</span><span class="d mut">4</span>
+      </div>
+    </div>
+    <p class="caption">FRM-018 · Datepicker</p>
+  </div>
+</div>
+</body></html>

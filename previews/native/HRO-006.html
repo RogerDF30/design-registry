@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stack{display:flex;flex-direction:column;gap:18px}
+.banner{display:flex;align-items:center;gap:16px;padding:13px 18px;border-radius:10px;font-size:14px;flex-wrap:wrap}
+.banner.dark{background:#121212;color:#FAFAFA}
+.banner.red{background:#E01E23;color:#fff}
+.banner .tag{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:3px 9px;border-radius:9999px;background:rgba(255,255,255,.16)}
+.banner .msg{flex:1;font-weight:500}
+.banner .msg b{font-weight:700}
+.banner a.link{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.banner .close{background:transparent;border:0;color:inherit;cursor:pointer;display:flex;opacity:.8}
+.banner .close:hover{opacity:1}
+.banner .close svg{width:18px;height:18px}
+.lbl{font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF}
+@media (max-width:560px){body{padding:16px}.banner .msg{flex:1 1 100%}}
+</style></head>
+<body>
+<div class="stack">
+  <span class="lbl">Announcement banner — dark</span>
+  <div class="banner dark">
+    <span class="tag">New</span>
+    <span class="msg"><b>Spring catalog is live.</b> 40+ new apparel styles ready to brand.</span>
+    <a class="link" href="#">Shop the drop →</a>
+    <button class="close" aria-label="Dismiss"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <span class="lbl">Announcement banner — red</span>
+  <div class="banner red">
+    <span class="tag">Limited</span>
+    <span class="msg"><b>Free rush shipping</b> on all orders placed before Friday.</span>
+    <a class="link" href="#">Claim offer →</a>
+    <button class="close" aria-label="Dismiss"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+</div>
+</body></html>

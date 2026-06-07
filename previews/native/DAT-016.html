@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding:28px 22px;width:100%;max-width:360px}.timer{gap:10px;justify-content:center}.box{width:100%;font-size:30px}.unit{flex:1}}
+.card{background:#121212;border-radius:16px;padding:36px 44px;box-shadow:0 6px 22px rgba(18,18,18,.09);text-align:center;color:#FAFAFA}
+.kick{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#E01E23;margin-bottom:18px}
+.timer{display:flex;gap:16px}
+.unit{display:flex;flex-direction:column;align-items:center}
+.box{background:#1d1d1d;border:1px solid #2a2a2a;border-radius:12px;width:74px;padding:16px 0;font-size:38px;font-weight:800;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.box.r{color:#E01E23}
+.u{font-size:11px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;margin-top:9px}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <div class="kick">Summer sale ends in</div>
+    <div class="timer">
+      <div class="unit"><div class="box" id="d">02</div><div class="u">Days</div></div>
+      <div class="unit"><div class="box" id="h">14</div><div class="u">Hours</div></div>
+      <div class="unit"><div class="box" id="m">37</div><div class="u">Minutes</div></div>
+      <div class="unit"><div class="box r" id="s">12</div><div class="u">Seconds</div></div>
+    </div>
+  </div>
+  <p class="caption">DAT-016 · Countdown Timer</p>
+  </div>
+</div>
+<script>
+var total=2*86400+14*3600+37*60+12;
+function pad(n){return String(n).padStart(2,'0');}
+function tick(){var t=total;document.getElementById('d').textContent=pad(Math.floor(t/86400));t%=86400;document.getElementById('h').textContent=pad(Math.floor(t/3600));t%=3600;document.getElementById('m').textContent=pad(Math.floor(t/60));document.getElementById('s').textContent=pad(t%60);total=total>0?total-1:0;}
+tick();setInterval(tick,1000);
+</script>
+</body></html>

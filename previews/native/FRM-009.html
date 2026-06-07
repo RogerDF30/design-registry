@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;max-width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:20px;padding-right:20px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:36px 40px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:420px}
+.lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;margin-bottom:18px}
+.row{display:flex;align-items:center;gap:13px;cursor:pointer;padding:9px 0}
+.row + .row{border-top:1px solid #ECECF0}
+.box{flex:none;width:22px;height:22px;border-radius:6px;border:1.5px solid #E7E7EC;background:#FFF;display:flex;align-items:center;justify-content:center;color:#FFF}
+.box.on{background:#E01E23;border-color:#E01E23}
+.box svg{width:14px;height:14px;opacity:0}
+.box.on svg{opacity:1}
+.txt{font-size:15px;font-weight:600;color:#121212}
+.row.off .txt{color:#5A5A60;font-weight:500}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <span class="lbl">Decoration methods</span>
+    <label class="row"><span class="box on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span class="txt">Screen print</span></label>
+    <label class="row"><span class="box on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span class="txt">Embroidery</span></label>
+    <label class="row off"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span class="txt">Heat transfer</span></label>
+    <label class="row off"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span class="txt">Laser engraving</span></label>
+  </div>
+  <p class="caption">FRM-009 · Checkbox Group</p>
+  </div>
+</div>
+</body></html>

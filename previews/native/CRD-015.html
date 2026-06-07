@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{min-height:100vh;display:flex;align-items:center;justify-content:center}
+.tile{width:200px;height:200px;background:#E01E23;color:#fff;border-radius:14px;box-shadow:0 6px 22px rgba(224,30,35,.28);padding:22px;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;transition:.18s}
+.tile:hover{background:#B3171B;transform:translateY(-3px)}
+.icon svg{width:32px;height:32px;stroke:#fff;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.label{font-size:17px;font-weight:700;letter-spacing:-.2px}
+.sub{font-size:12px;color:rgba(255,255,255,.75);margin-top:3px}
+</style></head>
+<body>
+<div class="stage">
+  <div class="tile">
+    <div class="icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L23 6H6"/></svg></div>
+    <div>
+      <div class="label">New Store Order</div>
+      <div class="sub">Start a fresh cart</div>
+    </div>
+  </div>
+</div>
+</body></html>

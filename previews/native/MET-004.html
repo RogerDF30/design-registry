@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.tag{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;margin-bottom:16px;display:block}
+.compare{position:relative;width:520px;max-width:100%;height:320px;border-radius:14px;overflow:hidden;box-shadow:0 6px 22px rgba(18,18,18,.09);user-select:none}
+.layer{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px}
+.after{background:linear-gradient(135deg,#E01E23,#B3171B);color:#fff}
+.before{background:#FAFAFA;color:#121212;border-right:none;width:55%;overflow:hidden;border-right:0}
+.before-inner{width:520px;height:320px;display:flex;align-items:center;justify-content:center;background-image:radial-gradient(#E7E7EC 1.5px,transparent 1.5px);background-size:16px 16px}
+.divider{position:absolute;top:0;bottom:0;left:55%;width:3px;background:#fff;box-shadow:0 0 0 1px rgba(18,18,18,.06)}
+.handle{position:absolute;top:50%;left:55%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:9999px;background:#fff;border:1px solid #E7E7EC;box-shadow:0 6px 22px rgba(18,18,18,.18);display:flex;align-items:center;justify-content:center;color:#E01E23;cursor:ew-resize}
+.pill{position:absolute;top:14px;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:4px 10px;border-radius:9999px}
+.pill.b{left:14px;background:#121212;color:#fff}
+.pill.a{right:14px;background:#fff;color:#E01E23}
+</style></head>
+<body>
+<span class="tag">MET-004 · Image Compare</span>
+<div class="compare">
+  <div class="layer after">After — Branded</div>
+  <div class="layer before"><div class="before-inner">Before — Blank</div></div>
+  <span class="pill b">Before</span>
+  <span class="pill a">After</span>
+  <div class="divider"></div>
+  <div class="handle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></svg></div>
+</div>
+</body></html>

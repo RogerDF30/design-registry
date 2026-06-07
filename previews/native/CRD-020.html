@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{min-height:100vh;display:flex;align-items:center;justify-content:center}
+.panel{background:#fff;border:1px solid #E7E7EC;border-radius:14px;box-shadow:0 6px 22px rgba(18,18,18,.09);overflow:hidden;max-width:380px;width:100%}
+.head{background:#121212;color:#fff;padding:18px 22px;display:flex;align-items:center;justify-content:space-between}
+.head h2{font-size:16px;font-weight:800;letter-spacing:-.2px}
+.head .id{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:#E01E23;font-weight:700}
+.row{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;border-bottom:1px solid #ECECF0;font-size:14px}
+.row:last-child{border-bottom:0}
+.k{color:#5A5A60}
+.v{font-weight:700}
+.pill{font-size:12px;font-weight:700;padding:3px 10px;border-radius:9999px}
+.pill.ok{color:#16a34a;background:#f0fdf4}
+.pill.red{color:#E01E23;background:#FDF2F2}
+</style></head>
+<body>
+<div class="stage">
+  <section class="panel">
+    <div class="head"><h2>Order Details</h2><span class="id">#CS-48201</span></div>
+    <div class="row"><span class="k">Customer</span><span class="v">Northwind Labs</span></div>
+    <div class="row"><span class="k">Items</span><span class="v">142 units</span></div>
+    <div class="row"><span class="k">Destination</span><span class="v">Berlin, DE</span></div>
+    <div class="row"><span class="k">Shipping</span><span class="v">Express · 2-day</span></div>
+    <div class="row"><span class="k">Payment</span><span class="pill ok">Paid</span></div>
+    <div class="row"><span class="k">Fulfillment</span><span class="pill red">In progress</span></div>
+  </section>
+</div>
+</body></html>

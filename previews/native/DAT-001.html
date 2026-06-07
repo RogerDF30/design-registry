@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:14px;box-shadow:0 6px 22px rgba(18,18,18,.09);overflow:hidden;max-width:760px;margin:0 auto}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;min-width:560px;border-collapse:collapse}
+th{text-align:left;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;padding:15px 20px;background:#FAFAFA;border-bottom:1px solid #E7E7EC;cursor:pointer;user-select:none}
+th .h{display:inline-flex;align-items:center;gap:5px}
+th.sort{color:#E01E23}
+th .car{display:inline-flex;color:inherit}
+th .car svg{width:13px;height:13px}
+td{padding:15px 20px;font-size:14px;color:#121212;font-weight:500;border-bottom:1px solid #ECECF0}
+tbody tr:nth-child(even){background:#FAFAFA}
+tbody tr:last-child td{border-bottom:none}
+.sku{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#5A5A60}
+.amt{font-weight:700}
+.bdg{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:9999px}
+.bdg.ok{background:#E6F4EC;color:#1E9E5A}
+.bdg.lo{background:#FDF2F2;color:#E01E23}
+.caption{margin:18px auto 0;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="card">
+  <div class="scroll">
+  <table>
+    <thead><tr>
+      <th><span class="h">Product</span></th>
+      <th>SKU</th>
+      <th class="sort"><span class="h">Price <span class="car"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 15 12 9 18 15"/></svg></span></span></th>
+      <th>Stock</th>
+    </tr></thead>
+    <tbody>
+      <tr><td>Heavyweight Hoodie</td><td class="sku">CS-HD-440</td><td class="amt">$32.00</td><td><span class="bdg ok">In stock</span></td></tr>
+      <tr><td>Ringspun Crew Tee</td><td class="sku">CS-TE-118</td><td class="amt">$11.50</td><td><span class="bdg ok">In stock</span></td></tr>
+      <tr><td>Performance Cap</td><td class="sku">CS-CP-207</td><td class="amt">$14.00</td><td><span class="bdg lo">Low</span></td></tr>
+      <tr><td>Quarter-Zip Pullover</td><td class="sku">CS-QZ-512</td><td class="amt">$41.00</td><td><span class="bdg ok">In stock</span></td></tr>
+      <tr><td>Insulated Tumbler</td><td class="sku">CS-TB-330</td><td class="amt">$19.00</td><td><span class="bdg lo">Low</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+</div>
+<p class="caption">DAT-001 · Table Standard</p>
+</body></html>

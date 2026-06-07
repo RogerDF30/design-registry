@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{min-height:100vh;display:flex;align-items:center;justify-content:center}
+.tile{position:relative;width:200px;height:200px;background:#121212;color:#FAFAFA;border-radius:14px;box-shadow:0 6px 22px rgba(18,18,18,.18);padding:22px;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;transition:.18s}
+.tile:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(18,18,18,.28)}
+.icon svg{width:30px;height:30px;stroke:#FAFAFA;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.badge{position:absolute;top:18px;right:18px;min-width:24px;height:24px;padding:0 7px;border-radius:9999px;background:#E01E23;color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.label{font-size:16px;font-weight:700;letter-spacing:-.2px}
+.sub{font-size:12px;color:#AFAFAF;margin-top:2px}
+</style></head>
+<body>
+<div class="stage">
+  <div class="tile">
+    <span class="badge">7</span>
+    <div class="icon"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div>
+    <div>
+      <div class="label">Pending Orders</div>
+      <div class="sub">Awaiting approval</div>
+    </div>
+  </div>
+</div>
+</body></html>

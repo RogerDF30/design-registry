@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.hero{position:relative;border-radius:16px;overflow:hidden;min-height:460px;display:flex;align-items:center;justify-content:center;text-align:center;
+  background:radial-gradient(120% 120% at 30% 20%,#2a2a2a 0%,#121212 60%,#000 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.55))}
+.inner{position:relative;z-index:2;padding:40px}
+.kicker{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#E01E23;margin-bottom:20px}
+.hero h1{font-size:clamp(30px,6.5vw,52px);font-weight:800;line-height:1.05;letter-spacing:-1.2px;color:#FAFAFA;max-width:680px;margin:0 auto 28px}
+.play{width:78px;height:78px;border-radius:9999px;background:#E01E23;border:0;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 10px 40px rgba(224,30,35,.45);transition:.2s}
+.play:hover{transform:scale(1.06);background:#B3171B}
+.play svg{width:30px;height:30px;fill:#fff;margin-left:4px}
+.cap{display:block;margin-top:18px;font-size:14px;font-weight:600;color:#AFAFAF}
+@media (max-width:560px){body{padding:16px}.hero{min-height:380px}.inner{padding:28px}}
+</style></head>
+<body>
+<section class="hero">
+  <div class="inner">
+    <div class="kicker">CompanyStore.IO Film</div>
+    <h1>See a store go from idea to doorstep.</h1>
+    <button class="play" aria-label="Play video"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+    <span class="cap">Watch the 90-second tour</span>
+  </div>
+</section>
+</body></html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;min-height:300px;border:1px solid #E7E7EC;border-radius:16px;background:#FFFFFF;padding:48px 32px;overflow:hidden}
+.alert{display:flex;align-items:center;gap:12px;padding:16px 22px;border-radius:9px;background:#FDF2F2;border:1px solid #E01E23;color:#B3171B;font-weight:700;font-size:15px}
+.alert .x{width:24px;height:24px;border-radius:6px;background:#E01E23;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+@keyframes shake{0%,82%,100%{transform:translateX(0)}84%{transform:translateX(-10px)}86%{transform:translateX(10px)}88%{transform:translateX(-8px)}90%{transform:translateX(8px)}92%{transform:translateX(-5px)}94%{transform:translateX(5px)}96%{transform:translateX(-2px)}98%{transform:translateX(2px)}}
+.anim{animation:shake 2.6s ease-in-out infinite}
+.chip{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;background:#FFFFFF;border:1px solid #E7E7EC;border-radius:9999px;padding:8px 16px}
+.chip b{color:#121212;font-weight:700}
+.chip .tag{color:#E01E23;font-weight:700}
+.note{font-size:11px;font-weight:500;letter-spacing:.3px;color:#AFAFAF;text-transform:none}
+.chip{flex-wrap:wrap;max-width:100%}
+@media (max-width:560px){body{padding:16px}.stage{padding:40px 18px}}
+</style></head>
+<body>
+<div class="stage">
+  <div class="alert anim"><span class="x">!</span>Invalid promo code</div>
+  <span class="chip"><b>Shake</b><span class="tag">· on form error</span><span class="note">loops to preview motion</span></span>
+</div>
+</body></html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;max-width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:20px;padding-right:20px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:36px 40px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:440px}
+.lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;margin-bottom:9px}
+.wrap{position:relative}
+.ico{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:#AFAFAF;display:flex}
+.ico svg{width:19px;height:19px}
+.fld{width:100%;font-family:inherit;font-size:15px;font-weight:500;color:#121212;background:#FFF;border:1px solid #E7E7EC;border-radius:8px;padding:13px 15px 13px 44px;outline:none;transition:border-color .15s,box-shadow .15s}
+.fld::placeholder{color:#AFAFAF;font-weight:400}
+.fld:focus{border-color:#E01E23;box-shadow:0 0 0 3px rgba(224,30,35,.15)}
+.fld:focus + .ico,.wrap:focus-within .ico{color:#E01E23}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <label class="lbl" for="f">Search catalog</label>
+    <div class="wrap">
+      <input id="f" class="fld" type="text" placeholder="Search products, SKUs, brands…" autofocus>
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+    </div>
+  </div>
+  <p class="caption">FRM-007 · Search Input</p>
+  </div>
+</div>
+</body></html>

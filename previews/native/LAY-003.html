@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.schem{background:#fff;border:1px solid #E7E7EC;border-radius:16px;padding:32px}
+.head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:24px}
+.head h3{font-size:20px;font-weight:800;letter-spacing:-.3px}
+.head .meta{font-size:12px;font-weight:600;color:#AFAFAF;font-family:ui-monospace,monospace}
+.stage{background:#FAFAFA;border:1px dashed #E7E7EC;border-radius:12px;padding:28px}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:20px}
+.blk{border-radius:8px;height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:14px;font-weight:700}
+.dark{background:#121212;color:#FAFAFA}
+.grey{background:#ECECF0;color:#5A5A60}
+.frac{font-size:11px;font-weight:600;opacity:.75;letter-spacing:.5px}
+.note{margin-top:18px;text-align:center;font-size:12px;font-weight:600;color:#AFAFAF}
+@media (max-width:560px){body{padding:16px}.schem{padding:22px}.stage{padding:18px}.grid{grid-template-columns:1fr}.blk{height:150px}}
+</style></head>
+<body>
+<div class="schem">
+  <div class="head"><h3>Two Column · Wide Left</h3><span class="meta">grid-template-columns: 2fr 1fr</span></div>
+  <div class="stage">
+    <div class="grid">
+      <div class="blk dark">Main content<span class="frac">⅔ · 2fr</span></div>
+      <div class="blk grey">Sidebar<span class="frac">⅓ · 1fr</span></div>
+    </div>
+    <div class="note">Main column left, sidebar right · gap: 20px</div>
+  </div>
+</div>
+</body></html>

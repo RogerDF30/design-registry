@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{min-height:100vh;display:flex;align-items:center;justify-content:center}
+.flip{width:300px;height:340px;perspective:1200px}
+.inner{position:relative;width:100%;height:100%;transition:transform .6s cubic-bezier(.4,0,.2,1);transform-style:preserve-3d}
+.flip:hover .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;box-shadow:0 6px 22px rgba(18,18,18,.09);padding:30px;display:flex;flex-direction:column;justify-content:center}
+.front{background:#fff;border:1px solid #E7E7EC}
+.back{background:#121212;color:#FAFAFA;transform:rotateY(180deg)}
+.icon{width:54px;height:54px;border-radius:12px;background:#FDF2F2;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.icon svg{width:26px;height:26px;stroke:#E01E23;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.front h2{font-size:20px;font-weight:800;letter-spacing:-.3px;margin-bottom:8px}
+.front p{font-size:13px;color:#5A5A60}
+.hint{margin-top:auto;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;color:#E01E23}
+.back h3{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#E01E23;margin-bottom:14px}
+.back ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.back li{display:flex;align-items:center;gap:9px;font-size:14px}
+.back svg{width:16px;height:16px;flex:none;stroke:#E01E23;stroke-width:2.25;stroke-linecap:round;stroke-linejoin:round;fill:none}
+</style></head>
+<body>
+<div class="stage">
+  <div class="flip">
+    <div class="inner">
+      <div class="face front">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7L12 12l8.7-5M12 22V12"/></svg></div>
+        <h2>Managed Inventory</h2>
+        <p>We hold, track, and replenish your stock automatically.</p>
+        <div class="hint">Hover to learn more →</div>
+      </div>
+      <div class="face back">
+        <h3>What's included</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Real-time stock dashboard</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Auto low-stock alerts</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Regional hub allocation</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Monthly reorder reports</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

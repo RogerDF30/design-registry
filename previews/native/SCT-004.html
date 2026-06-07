@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.sec{max-width:640px;margin:0 auto}
+.head{text-align:center;margin-bottom:32px}
+.kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#E01E23}
+.head h2{font-size:32px;font-weight:800;letter-spacing:-.7px;margin-top:10px}
+.item{background:#fff;border:1px solid #E7E7EC;border-radius:12px;margin-bottom:12px;overflow:hidden}
+.q{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;cursor:pointer;font-size:15px;font-weight:700;list-style:none}
+.q::-webkit-details-marker{display:none}
+.chev{width:20px;height:20px;flex:none;stroke:#AFAFAF;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none;transition:.2s}
+details[open] .chev{transform:rotate(180deg);stroke:#E01E23}
+details[open] .q{color:#E01E23}
+.a{padding:0 22px 20px;font-size:14px;color:#5A5A60}
+</style></head>
+<body>
+<section class="sec">
+  <div class="head">
+    <span class="kicker">Support</span>
+    <h2>Frequently asked questions</h2>
+  </div>
+  <details class="item" open>
+    <summary class="q">How fast can we launch a store?<svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="a">Most stores go live within 5 business days. We handle product setup, branding, and warehousing so your team only approves the final design.</div>
+  </details>
+  <details class="item">
+    <summary class="q">Do you ship internationally?<svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="a">Yes. We operate fulfillment hubs across North America, Europe, and Asia-Pacific, with duties and customs handled for you.</div>
+  </details>
+  <details class="item">
+    <summary class="q">Can we automate new-hire kits?<svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="a">Absolutely. Connect your HRIS and every new hire automatically receives a branded welcome kit before their first day.</div>
+  </details>
+  <details class="item">
+    <summary class="q">What's your minimum order quantity?<svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="a">There's no minimum on the managed store — we print and ship on demand. Bulk runs start at 25 units for better unit pricing.</div>
+  </details>
+</section>
+</body></html>

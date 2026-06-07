@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:20px;padding-right:20px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:34px 40px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:440px}
+h3{font-size:18px;font-weight:800;margin-bottom:24px}
+.tl{position:relative;padding-left:30px}
+.tl::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:#E7E7EC}
+.ev{position:relative;padding-bottom:24px}
+.ev:last-child{padding-bottom:0}
+.ev::before{content:"";position:absolute;left:-27px;top:4px;width:14px;height:14px;border-radius:50%;background:#FFF;border:3px solid #E7E7EC}
+.ev.done::before{background:#E01E23;border-color:#E01E23}
+.ev.now::before{border-color:#E01E23;box-shadow:0 0 0 4px #FDF2F2}
+.t{font-size:15px;font-weight:700;color:#121212}
+.d{font-size:12px;font-weight:600;color:#AFAFAF;margin-top:1px}
+.x{font-size:13px;color:#5A5A60;margin-top:4px}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <h3>Order timeline</h3>
+    <div class="tl">
+      <div class="ev done"><div class="t">Order placed</div><div class="d">Jun 2, 2026 · 09:14</div><div class="x">240 units · embroidery, 2 locations</div></div>
+      <div class="ev done"><div class="t">Artwork approved</div><div class="d">Jun 3, 2026 · 16:40</div><div class="x">Proof signed off by Northwind Trading</div></div>
+      <div class="ev now"><div class="t">In production</div><div class="d">Jun 6, 2026 · today</div><div class="x">68% complete — on schedule</div></div>
+      <div class="ev"><div class="t">Quality check</div><div class="d">Est. Jun 15, 2026</div></div>
+      <div class="ev"><div class="t">Shipped</div><div class="d">Est. Jun 18, 2026</div></div>
+    </div>
+  </div>
+  <p class="caption">DAT-013 · Timeline Vertical</p>
+  </div>
+</div>
+</body></html>

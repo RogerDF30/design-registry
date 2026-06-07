@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;min-height:300px;border:1px solid #E7E7EC;border-radius:16px;background:#FFFFFF;padding:40px 32px;overflow:hidden}
+.section{width:100%;max-width:520px;border-radius:14px;background:#FAFAFA;border:1px solid #E7E7EC;padding:30px 32px;box-shadow:0 6px 22px rgba(18,18,18,.06)}
+.section .kicker{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#E01E23;margin-bottom:12px;display:block}
+.section h2{font-size:28px;font-weight:700;letter-spacing:-.6px;color:#121212}
+.section p{font-size:14px;color:#5A5A60;margin-top:8px}
+@keyframes reveal{0%{opacity:0;transform:translateY(40px)}30%{opacity:1;transform:translateY(0)}82%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(40px)}}
+.anim{animation:reveal 3s ease-in-out infinite}
+.chip{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;background:#FFFFFF;border:1px solid #E7E7EC;border-radius:9999px;padding:8px 16px}
+.chip b{color:#121212;font-weight:700}
+.chip .tag{color:#E01E23;font-weight:700}
+.note{font-size:11px;font-weight:500;letter-spacing:.3px;color:#AFAFAF;text-transform:none}
+.chip{flex-wrap:wrap;max-width:100%}
+@media (max-width:560px){body{padding:16px}.stage{padding:32px 18px}.section{padding:26px 22px}}
+</style></head>
+<body>
+<div class="stage">
+  <div class="section anim">
+    <span class="kicker">How it works</span>
+    <h2>One platform, every order shipped.</h2>
+    <p>Design, warehouse, and fulfill branded merch from a single dashboard.</p>
+  </div>
+  <span class="chip"><b>Section Reveal</b><span class="tag">· default section entrance</span><span class="note">loops to preview motion</span></span>
+</div>
+</body></html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.schem{background:#fff;border:1px solid #E7E7EC;border-radius:16px;padding:32px}
+.head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:24px}
+.head h3{font-size:20px;font-weight:800;letter-spacing:-.3px}
+.head .meta{font-size:12px;font-weight:600;color:#AFAFAF;font-family:ui-monospace,monospace}
+.stage{background:#FAFAFA;border:1px dashed #E7E7EC;border-radius:12px;padding:28px;display:flex;justify-content:center}
+.col{width:100%;max-width:800px;display:flex;flex-direction:column;gap:14px}
+.blk{border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.dark{background:#121212;color:#FAFAFA}
+.red{background:#E01E23;color:#fff}
+.grey{background:#ECECF0;color:#5A5A60}
+.maxlbl{text-align:center;font-size:11px;font-weight:700;color:#AFAFAF;letter-spacing:1px;text-transform:uppercase}
+@media (max-width:560px){body{padding:16px}.schem{padding:22px}.stage{padding:18px}}
+</style></head>
+<body>
+<div class="schem">
+  <div class="head"><h3>Single Column</h3><span class="meta">max-width: 800px</span></div>
+  <div class="stage">
+    <div class="col">
+      <div class="maxlbl">↤ 800px content container ↦</div>
+      <div class="blk dark" style="height:60px">Header</div>
+      <div class="blk red" style="height:120px">Hero / Lead</div>
+      <div class="blk grey" style="height:90px">Body content</div>
+      <div class="blk grey" style="height:90px">Body content</div>
+      <div class="blk dark" style="height:50px">Footer</div>
+    </div>
+  </div>
+</div>
+</body></html>

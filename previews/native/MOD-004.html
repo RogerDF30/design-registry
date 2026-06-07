@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{position:relative;min-height:560px;border-radius:16px;background:#FAFAFA;border:1px solid #E7E7EC;overflow:hidden}
+.dim{position:absolute;inset:0;background:rgba(18,18,18,.45)}
+.drawer{position:absolute;top:0;right:0;bottom:0;width:min(380px,85%);background:#fff;box-shadow:-8px 0 30px rgba(18,18,18,.12);display:flex;flex-direction:column}
+.d-head{display:flex;align-items:center;justify-content:space-between;padding:22px;border-bottom:1px solid #E7E7EC}
+.d-head h3{font-size:18px;font-weight:800}
+.d-x{width:32px;height:32px;border-radius:8px;border:1px solid #E7E7EC;background:#fff;display:flex;align-items:center;justify-content:center;color:#5A5A60}
+.d-body{padding:22px;overflow:auto;flex:1}
+.hero{height:150px;border-radius:12px;background:linear-gradient(135deg,#E01E23,#121212);margin-bottom:18px}
+.row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #ECECF0;font-size:14px}
+.row span:first-child{color:#5A5A60}.row span:last-child{font-weight:700}
+.d-foot{padding:18px 22px;border-top:1px solid #E7E7EC}
+.btn-red{width:100%;font-family:inherit;font-weight:700;font-size:14px;padding:12px;border-radius:8px;border:none;background:#E01E23;color:#fff;cursor:pointer}
+.btn-red:hover{background:#B3171B}
+.tag{position:absolute;top:14px;left:14px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF}
+</style></head>
+<body>
+<div class="stage">
+  <span class="tag">MOD-004 · Drawer Right</span>
+  <div class="dim"></div>
+  <div class="drawer">
+    <div class="d-head">
+      <h3>Order #4821</h3>
+      <button class="d-x"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="d-body">
+      <div class="hero"></div>
+      <div class="row"><span>Customer</span><span>Acme Corp</span></div>
+      <div class="row"><span>Items</span><span>120 units</span></div>
+      <div class="row"><span>Status</span><span style="color:#E01E23">In production</span></div>
+      <div class="row"><span>Total</span><span>$5,760.00</span></div>
+      <div class="row"><span>Ship by</span><span>Jun 18, 2026</span></div>
+    </div>
+    <div class="d-foot"><button class="btn-red">View full order</button></div>
+  </div>
+</div>
+</body></html>

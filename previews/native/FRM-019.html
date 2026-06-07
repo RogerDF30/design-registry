@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;max-width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:20px;padding-right:20px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:24px 28px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:620px}
+.lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;margin-bottom:16px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#5A5A60;background:#FFF;border:1px solid #E7E7EC;border-radius:9999px;padding:8px 15px;cursor:pointer;transition:all .15s}
+.chip:hover{border-color:#AFAFAF}
+.chip.on{background:#FDF2F2;border-color:#E01E23;color:#E01E23}
+.chip .ck{width:16px;height:16px;border-radius:5px;border:1.5px solid #E7E7EC;display:flex;align-items:center;justify-content:center;color:#FFF}
+.chip.on .ck{background:#E01E23;border-color:#E01E23}
+.chip .ck svg{width:11px;height:11px;opacity:0}
+.chip.on .ck svg{opacity:1}
+.clr{margin-left:auto;font-size:13px;font-weight:700;color:#E01E23;background:none;border:none;cursor:pointer;font-family:inherit}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <span class="lbl">Filter products</span>
+    <div class="bar">
+      <span class="chip on"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Apparel</span>
+      <span class="chip on"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>In stock</span>
+      <span class="chip"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Drinkware</span>
+      <span class="chip"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Eco-friendly</span>
+      <span class="chip"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Bags</span>
+      <button class="clr">Clear all</button>
+    </div>
+  </div>
+  <p class="caption">FRM-019 · Inline Filter</p>
+  </div>
+</div>
+</body></html>

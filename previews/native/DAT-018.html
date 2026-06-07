@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:20px;padding-right:20px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:28px 30px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:480px}
+.card svg{width:100%;height:auto;display:block}
+.head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+h3{font-size:18px;font-weight:800}
+.big{font-size:26px;font-weight:800;color:#E01E23;letter-spacing:-.5px}
+.sub{font-size:13px;color:#AFAFAF;margin-bottom:18px}
+.gl{stroke:#ECECF0;stroke-width:1}
+.ax{font-family:Manrope,sans-serif;font-size:11px;font-weight:600;fill:#AFAFAF}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <div class="head"><h3>Revenue trend</h3><span class="big">$184K</span></div>
+    <div class="sub">Net revenue, last 7 months</div>
+    <svg width="420" height="200" viewBox="0 0 420 200">
+      <line class="gl" x1="34" y1="20" x2="420" y2="20"/>
+      <line class="gl" x1="34" y1="70" x2="420" y2="70"/>
+      <line class="gl" x1="34" y1="120" x2="420" y2="120"/>
+      <line class="gl" x1="34" y1="170" x2="420" y2="170"/>
+      <text class="ax" x="0" y="24">200</text><text class="ax" x="0" y="74">150</text><text class="ax" x="6" y="124">100</text><text class="ax" x="12" y="174">50</text>
+      <defs><linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E01E23" stop-opacity=".18"/><stop offset="100%" stop-color="#E01E23" stop-opacity="0"/></linearGradient></defs>
+      <path d="M48 140 L110 120 L172 130 L234 90 L296 70 L358 50 L406 40 L406 170 L48 170 Z" fill="url(#ar)"/>
+      <path d="M48 140 L110 120 L172 130 L234 90 L296 70 L358 50 L406 40" fill="none" stroke="#E01E23" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="406" cy="40" r="5" fill="#E01E23" stroke="#FFF" stroke-width="2"/>
+      <text class="ax" x="42" y="190">Jan</text><text class="ax" x="104" y="190">Feb</text><text class="ax" x="166" y="190">Mar</text><text class="ax" x="228" y="190">Apr</text><text class="ax" x="290" y="190">May</text><text class="ax" x="352" y="190">Jun</text><text class="ax" x="396" y="190">Jul</text>
+    </svg>
+  </div>
+  <p class="caption">DAT-018 · Chart Card Line</p>
+  </div>
+</div>
+</body></html>

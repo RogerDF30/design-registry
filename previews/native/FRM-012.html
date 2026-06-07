@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;max-width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:20px;padding-right:20px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:36px 40px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:440px}
+.head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:20px}
+.lbl{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60}
+.val{font-size:18px;font-weight:800;color:#E01E23}
+.track{position:relative;height:6px;border-radius:9999px;background:#E7E7EC}
+.fill{position:absolute;left:0;top:0;height:6px;width:62%;border-radius:9999px;background:#E01E23}
+.thumb{position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF;border:3px solid #E01E23;box-shadow:0 2px 6px rgba(224,30,35,.3)}
+.scale{display:flex;justify-content:space-between;margin-top:14px;font-size:12px;color:#AFAFAF;font-weight:600}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <div class="head"><span class="lbl">Order quantity</span><span class="val">620 units</span></div>
+    <div class="track"><div class="fill"></div><div class="thumb"></div></div>
+    <div class="scale"><span>50</span><span>1000</span></div>
+  </div>
+  <p class="caption">FRM-012 · Range Slider</p>
+  </div>
+</div>
+</body></html>

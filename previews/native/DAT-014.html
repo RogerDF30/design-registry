@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding:28px 24px 28px}.lab{font-size:11px}.dt{font-size:10px;top:42px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:40px 44px 34px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:680px}
+h3{font-size:18px;font-weight:800;margin-bottom:38px}
+.tl{position:relative;display:flex;justify-content:space-between}
+.tl::before{content:"";position:absolute;left:7px;right:7px;top:7px;height:2px;background:#E7E7EC}
+.tl::after{content:"";position:absolute;left:7px;top:7px;width:50%;height:2px;background:#E01E23}
+.ms{position:relative;display:flex;flex-direction:column;align-items:center;width:16px;text-align:center}
+.ms::before{content:"";width:16px;height:16px;border-radius:50%;background:#FFF;border:3px solid #E7E7EC;z-index:1}
+.ms.done::before{background:#E01E23;border-color:#E01E23}
+.ms.now::before{border-color:#E01E23;box-shadow:0 0 0 4px #FDF2F2}
+.lab{position:absolute;top:26px;white-space:nowrap;font-size:13px;font-weight:700;color:#121212}
+.dt{position:absolute;top:46px;white-space:nowrap;font-size:11px;font-weight:600;color:#AFAFAF}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <h3>Project milestones</h3>
+    <div class="tl">
+      <div class="ms done"><span class="lab">Kickoff</span><span class="dt">Jun 2</span></div>
+      <div class="ms done"><span class="lab">Proof</span><span class="dt">Jun 3</span></div>
+      <div class="ms now"><span class="lab">Production</span><span class="dt">Jun 6</span></div>
+      <div class="ms"><span class="lab">QA</span><span class="dt">Jun 15</span></div>
+      <div class="ms"><span class="lab">Delivered</span><span class="dt">Jun 18</span></div>
+    </div>
+  </div>
+  <p class="caption">DAT-014 · Timeline Horizontal</p>
+  </div>
+</div>
+</body></html>

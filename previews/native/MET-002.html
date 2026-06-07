@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.tag{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;margin-bottom:16px;display:block}
+.card{width:min(280px,100%);background:#fff;border:1px solid #E7E7EC;border-radius:16px;padding:26px;text-align:center;box-shadow:0 1px 2px rgba(18,18,18,.05)}
+.card svg{width:100%;max-width:200px;height:auto}
+.card h3{font-size:15px;font-weight:800;margin-top:16px}
+.card p{font-size:13px;color:#AFAFAF}
+</style></head>
+<body>
+<span class="tag">MET-002 · Analog Clock</span>
+<div class="card">
+  <svg width="200" height="200" viewBox="0 0 200 200">
+    <circle cx="100" cy="100" r="94" fill="#fff" stroke="#E7E7EC" stroke-width="2"/>
+    <circle cx="100" cy="100" r="94" fill="none" stroke="#121212" stroke-width="3"/>
+    <g stroke="#121212" stroke-width="3" stroke-linecap="round">
+      <line x1="100" y1="14" x2="100" y2="26"/>
+      <line x1="186" y1="100" x2="174" y2="100"/>
+      <line x1="100" y1="186" x2="100" y2="174"/>
+      <line x1="14" y1="100" x2="26" y2="100"/>
+    </g>
+    <g stroke="#AFAFAF" stroke-width="2" stroke-linecap="round">
+      <line x1="143" y1="25" x2="137" y2="35"/><line x1="175" y1="57" x2="165" y2="63"/>
+      <line x1="175" y1="143" x2="165" y2="137"/><line x1="143" y1="175" x2="137" y2="165"/>
+      <line x1="57" y1="175" x2="63" y2="165"/><line x1="25" y1="143" x2="35" y2="137"/>
+      <line x1="25" y1="57" x2="35" y2="63"/><line x1="57" y1="25" x2="63" y2="35"/>
+    </g>
+    <line id="hour" x1="100" y1="100" x2="100" y2="55" stroke="#121212" stroke-width="6" stroke-linecap="round"/>
+    <line id="min" x1="100" y1="100" x2="100" y2="32" stroke="#121212" stroke-width="4" stroke-linecap="round"/>
+    <line id="sec" x1="100" y1="112" x2="100" y2="30" stroke="#E01E23" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="100" cy="100" r="6" fill="#E01E23"/>
+  </svg>
+  <h3>Workshop Time</h3>
+  <p>Local — PST</p>
+</div>
+<script>
+function tick(){
+  var n=new Date();
+  var s=n.getSeconds(),m=n.getMinutes(),h=n.getHours()%12;
+  document.getElementById('sec').setAttribute('transform','rotate('+(s*6)+' 100 100)');
+  document.getElementById('min').setAttribute('transform','rotate('+(m*6+s*0.1)+' 100 100)');
+  document.getElementById('hour').setAttribute('transform','rotate('+(h*30+m*0.5)+' 100 100)');
+}
+tick();setInterval(tick,1000);
+</script>
+</body></html>

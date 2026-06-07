@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:20px;padding-right:20px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:26px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:420px}
+.top{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.sk{background:linear-gradient(90deg,#ECECF0 25%,#F5F5F7 50%,#ECECF0 75%);background-size:200% 100%;animation:sh 1.4s ease-in-out infinite;border-radius:6px}
+@keyframes sh{0%{background-position:200% 0}100%{background-position:-200% 0}}
+.avatar{width:52px;height:52px;border-radius:50%;flex:none}
+.line{height:13px}
+.l60{width:60%}.l40{width:40%}.l100{width:100%}.l85{width:85%}.l70{width:70%}
+.stack > *{margin-bottom:9px}
+.stack > *:last-child{margin-bottom:0}
+.img{height:120px;border-radius:10px;margin-bottom:18px}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <div class="sk img"></div>
+    <div class="top">
+      <div class="sk avatar"></div>
+      <div class="stack" style="flex:1"><div class="sk line l60"></div><div class="sk line l40"></div></div>
+    </div>
+    <div class="stack">
+      <div class="sk line l100"></div>
+      <div class="sk line l85"></div>
+      <div class="sk line l70"></div>
+    </div>
+  </div>
+  <p class="caption">DAT-021 · Skeleton Screen</p>
+  </div>
+</div>
+</body></html>

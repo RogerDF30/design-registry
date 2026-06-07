@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.sec{max-width:980px;margin:0 auto}
+.head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:28px}
+.kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#E01E23}
+.head h2{font-size:30px;font-weight:800;letter-spacing:-.7px;margin-top:8px}
+.all{font-size:13px;font-weight:700;color:#E01E23;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid #E7E7EC;border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(18,18,18,.05)}
+.vis{height:130px;background:#FDF2F2;display:flex;align-items:center;justify-content:center}
+.vis svg{width:54px;height:54px;stroke:#E01E23;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.body{padding:16px}
+.name{font-size:14px;font-weight:700}
+.cat{font-size:11px;color:#AFAFAF;margin-top:1px}
+.row{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+.price{font-size:16px;font-weight:800}
+.add{width:34px;height:34px;border-radius:9px;background:#E01E23;border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.15s}
+.add:hover{background:#B3171B}
+.add svg{width:18px;height:18px;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}}
+</style></head>
+<body>
+<section class="sec">
+  <div class="head"><div><span class="kicker">Shop</span><h2>Best sellers</h2></div><a class="all" href="#">View all →</a></div>
+  <div class="grid">
+    <article class="card"><div class="vis"><svg viewBox="0 0 24 24"><path d="M3 9l3-6h12l3 6"/><path d="M3 9v10a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/><path d="M8 9a4 4 0 0 0 8 0"/></svg></div><div class="body"><div class="name">Heavyweight Hoodie</div><div class="cat">Apparel</div><div class="row"><span class="price">$58</span><button class="add"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article>
+    <article class="card"><div class="vis"><svg viewBox="0 0 24 24"><path d="M4 7l8-4 8 4-8 4z"/><path d="M4 7v6l8 4 8-4V7"/></svg></div><div class="body"><div class="name">Insulated Bottle</div><div class="cat">Drinkware</div><div class="row"><span class="price">$32</span><button class="add"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article>
+    <article class="card"><div class="vis"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 0 0-8 8h16a8 8 0 0 0-8-8z"/><path d="M2 12h20"/></svg></div><div class="body"><div class="name">Embroidered Cap</div><div class="cat">Headwear</div><div class="row"><span class="price">$24</span><button class="add"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article>
+    <article class="card"><div class="vis"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M14 2v6h6"/></svg></div><div class="body"><div class="name">Softcover Notebook</div><div class="cat">Stationery</div><div class="row"><span class="price">$16</span><button class="add"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article>
+  </div>
+</section>
+</body></html>

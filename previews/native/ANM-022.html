@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:26px;min-height:300px;border:1px solid #E7E7EC;border-radius:16px;background:#121212;padding:48px 40px;overflow:hidden}
+.kicker{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#E01E23}
+.head{font-size:clamp(30px,8vw,46px);font-weight:800;line-height:1.05;letter-spacing:-1.5px;color:#FAFAFA;max-width:560px}
+.head b{color:#E01E23}
+@keyframes heroDrift{0%{opacity:0;transform:translateX(-90px)}35%{opacity:1;transform:translateX(0)}82%{opacity:1;transform:translateX(0)}100%{opacity:0;transform:translateX(-90px)}}
+.anim{animation:heroDrift 3s ease-in-out infinite}
+.chip{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:9999px;padding:8px 16px}
+.chip b{color:#FAFAFA;font-weight:700}
+.chip .tag{color:#E01E23;font-weight:700}
+.note{font-size:11px;font-weight:500;letter-spacing:.3px;color:#7a7a80;text-transform:none}
+.chip{flex-wrap:wrap;max-width:100%}
+@media (max-width:560px){body{padding:16px}.stage{padding:36px 22px}
+@keyframes heroDrift{0%{opacity:0;transform:translateX(-44px)}35%{opacity:1;transform:translateX(0)}82%{opacity:1;transform:translateX(0)}100%{opacity:0;transform:translateX(-44px)}}}
+</style></head>
+<body>
+<div class="stage">
+  <div class="anim">
+    <span class="kicker">CompanyStore.IO</span>
+    <h1 class="head">Swag your team is proud to wear<b>.</b></h1>
+  </div>
+  <span class="chip"><b>Hero Drift Right</b><span class="tag">· hero entrance on load</span><span class="note">loops to preview motion</span></span>
+</div>
+</body></html>

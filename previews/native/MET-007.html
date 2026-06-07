@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.tag{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;margin-bottom:16px;display:block}
+.cal{width:100%;max-width:340px;background:#fff;border:1px solid #E7E7EC;border-radius:16px;padding:20px;box-shadow:0 1px 2px rgba(18,18,18,.05)}
+.head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.head h3{font-size:17px;font-weight:800}
+.nav{display:flex;gap:6px}
+.nav button{width:30px;height:30px;border-radius:8px;border:1px solid #E7E7EC;background:#fff;color:#5A5A60;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.dow,.days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.dow span{text-align:center;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;padding:6px 0}
+.days button{aspect-ratio:1;border:none;background:none;font-family:inherit;font-size:14px;font-weight:600;color:#121212;border-radius:8px;cursor:pointer}
+.days button:hover{background:#FAFAFA}
+.days .mut{color:#D8D8DD}
+.days .sel{background:#E01E23;color:#fff}
+.days .today{box-shadow:inset 0 0 0 1px #E7E7EC}
+</style></head>
+<body>
+<span class="tag">MET-007 · Calendar Widget</span>
+<div class="cal">
+  <div class="head">
+    <h3>June 2026</h3>
+    <div class="nav">
+      <button><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button>
+      <button><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
+    </div>
+  </div>
+  <div class="dow"><span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span></div>
+  <div class="days">
+    <button class="mut">31</button><button>1</button><button>2</button><button>3</button><button>4</button><button>5</button><button>6</button>
+    <button>7</button><button>8</button><button>9</button><button>10</button><button>11</button><button>12</button><button>13</button>
+    <button>14</button><button>15</button><button>16</button><button>17</button><button class="sel">18</button><button>19</button><button>20</button>
+    <button>21</button><button>22</button><button>23</button><button>24</button><button>25</button><button>26</button><button>27</button>
+    <button>28</button><button>29</button><button>30</button><button class="mut">1</button><button class="mut">2</button><button class="mut">3</button><button class="mut">4</button>
+  </div>
+</div>
+</body></html>

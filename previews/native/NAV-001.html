@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.nav{position:sticky;top:0;display:flex;align-items:center;gap:40px;background:#121212;padding:0 28px;height:68px;border-radius:14px;box-shadow:0 6px 22px rgba(18,18,18,.09)}
+.nav-links{display:flex;gap:30px;margin:0 auto}
+.nav-links a{color:#AFAFAF;text-decoration:none;font-weight:600;font-size:15px;transition:color .15s}
+.nav-links a:hover{color:#FAFAFA}
+.nav-links a.active{color:#FAFAFA}
+.cta{background:#E01E23;color:#FAFAFA;border:none;font-family:inherit;font-weight:700;font-size:15px;padding:11px 22px;border-radius:8px;cursor:pointer;transition:background .15s}
+.cta:hover{background:#B3171B}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF}
+.burger{display:none;margin-left:auto;background:none;border:none;color:#FAFAFA;cursor:pointer;padding:6px}
+.burger svg{width:24px;height:24px;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;fill:none;display:block}
+@media (max-width:560px){
+  body{padding:16px}
+  .nav{gap:14px;padding:0 16px}
+  .nav-links{display:none}
+  .burger{display:block}
+  .cta{padding:11px 16px}
+}
+</style></head>
+<body>
+<header class="nav">
+  <svg width="150" height="22" viewBox="0 0 190 28" xmlns="http://www.w3.org/2000/svg" aria-label="CompanyStore.IO"><text x="0" y="21" style="font-family:Manrope,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.5px" fill="#FAFAFA">CompanyStore<tspan fill="#E01E23">.</tspan>IO</text></svg>
+  <nav class="nav-links">
+    <a href="#" class="active">Product</a>
+    <a href="#">Solutions</a>
+    <a href="#">Pricing</a>
+    <a href="#">Docs</a>
+    <a href="#">Company</a>
+  </nav>
+  <button class="burger" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></button>
+  <button class="cta">Get a quote</button>
+</header>
+<p class="caption">NAV-001 · Top Bar Dark</p>
+</body></html>

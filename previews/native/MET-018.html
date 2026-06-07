@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{position:relative;min-height:460px;border-radius:16px;background:#fff;border:1px solid #E7E7EC;overflow:hidden;padding:30px}
+.tag{position:absolute;top:14px;left:14px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;z-index:2}
+.ghost{opacity:.4}
+.line{height:12px;border-radius:9999px;background:#ECECF0;margin-bottom:14px}
+.line.w1{width:60%}.line.w2{width:90%}.line.w3{width:75%}.line.w4{width:85%}.line.w5{width:50%}
+.h{height:22px;width:40%;border-radius:9999px;background:#E7E7EC;margin:24px 0 18px}
+.btn{position:absolute;bottom:24px;right:24px;width:50px;height:50px;border-radius:9999px;background:#E01E23;color:#fff;border:none;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(224,30,35,.35);cursor:pointer}
+.chip{position:absolute;bottom:34px;right:86px;font-size:12px;font-weight:600;background:#121212;color:#fff;padding:6px 11px;border-radius:7px}
+</style></head>
+<body>
+<div class="stage">
+  <span class="tag">MET-018 · Scroll Back</span>
+  <div class="ghost" style="margin-top:30px">
+    <div class="h"></div>
+    <div class="line w2"></div><div class="line w4"></div><div class="line w3"></div>
+    <div class="h"></div>
+    <div class="line w1"></div><div class="line w5"></div><div class="line w4"></div><div class="line w2"></div>
+  </div>
+  <span class="chip">Back to top</span>
+  <button class="btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+</div>
+</body></html>

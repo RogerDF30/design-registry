@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{position:relative;min-height:360px;border-radius:16px;background:#FAFAFA;border:1px solid #E7E7EC;display:flex;align-items:center;justify-content:center}
+.anchor{position:relative}
+.trigger{font-family:inherit;font-weight:700;font-size:14px;padding:11px 16px;border-radius:8px;border:1px solid #E7E7EC;background:#fff;display:inline-flex;align-items:center;gap:8px}
+.pop{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(100% + 14px);width:min(280px,calc(100vw - 56px));background:#fff;border:1px solid #E7E7EC;border-radius:12px;box-shadow:0 6px 22px rgba(18,18,18,.09);padding:18px}
+.pop::after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:8px solid transparent;border-top-color:#fff}
+.pop::before{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:9px solid transparent;border-top-color:#E7E7EC;margin-top:1px}
+.pop h4{font-size:15px;font-weight:800;margin-bottom:6px}
+.pop p{font-size:13px;color:#5A5A60;margin-bottom:14px}
+.pop .btn{font-family:inherit;font-weight:700;font-size:13px;padding:8px 14px;border-radius:8px;border:none;background:#E01E23;color:#fff;cursor:pointer}
+.tag{position:absolute;top:14px;left:14px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF}
+</style></head>
+<body>
+<div class="stage">
+  <span class="tag">MOD-013 · Popover</span>
+  <div class="anchor">
+    <div class="pop">
+      <h4>Bulk pricing</h4>
+      <p>Discounts unlock at 50, 100 and 250 units. Apply to this product line?</p>
+      <button class="btn">Enable tiers</button>
+    </div>
+    <button class="trigger">Pricing
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+    </button>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:14px;box-shadow:0 6px 22px rgba(18,18,18,.09);overflow:hidden;max-width:720px;margin:0 auto}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;min-width:560px;border-collapse:collapse}
+th{text-align:left;font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;padding:9px 16px;background:#FAFAFA;border-bottom:1px solid #E7E7EC}
+th.r,td.r{text-align:right}
+td{padding:7px 16px;font-size:13px;color:#121212;font-weight:500;border-bottom:1px solid #ECECF0}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#FAFAFA}
+.sku{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:#AFAFAF}
+.amt{font-weight:700}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px}
+.caption{margin:18px auto 0;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="card">
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Order</th><th>Customer</th><th>Status</th><th class="r">Qty</th><th class="r">Total</th></tr></thead>
+    <tbody>
+      <tr><td class="sku">#10482</td><td>Northwind Trading</td><td><span class="dot" style="background:#1E9E5A"></span>Shipped</td><td class="r">240</td><td class="r amt">$7,680</td></tr>
+      <tr><td class="sku">#10481</td><td>Brightline Labs</td><td><span class="dot" style="background:#E01E23"></span>In production</td><td class="r">120</td><td class="r amt">$1,380</td></tr>
+      <tr><td class="sku">#10480</td><td>Sequoia HR</td><td><span class="dot" style="background:#1E9E5A"></span>Shipped</td><td class="r">500</td><td class="r amt">$20,500</td></tr>
+      <tr><td class="sku">#10479</td><td>Cascade Outfitters</td><td><span class="dot" style="background:#AFAFAF"></span>Draft</td><td class="r">75</td><td class="r amt">$1,050</td></tr>
+      <tr><td class="sku">#10478</td><td>Vela Robotics</td><td><span class="dot" style="background:#E01E23"></span>In production</td><td class="r">300</td><td class="r amt">$4,200</td></tr>
+      <tr><td class="sku">#10477</td><td>Meridian Bank</td><td><span class="dot" style="background:#1E9E5A"></span>Shipped</td><td class="r">180</td><td class="r amt">$5,760</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div>
+<p class="caption">DAT-003 · Table Compact</p>
+</body></html>

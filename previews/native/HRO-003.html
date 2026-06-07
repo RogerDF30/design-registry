@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#FFFFFF;border:1px solid #E7E7EC;border-radius:16px;overflow:hidden;min-height:440px}
+.left{padding:64px 48px;display:flex;flex-direction:column;justify-content:center}
+.kicker{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#E01E23;margin-bottom:18px}
+.left h1{font-size:clamp(30px,6vw,48px);font-weight:800;line-height:1.06;letter-spacing:-1px;margin-bottom:20px}
+.left p{font-size:17px;color:#5A5A60;margin-bottom:30px;max-width:420px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:700;padding:13px 26px;border-radius:9px;text-decoration:none;border:0;cursor:pointer;transition:.18s}
+.btn-red{background:#E01E23;color:#fff}.btn-red:hover{background:#B3171B}
+.btn-dark{background:transparent;color:#121212;border:1px solid #E7E7EC}.btn-dark:hover{background:#FAFAFA}
+.visual{background:linear-gradient(135deg,#1c1c1c,#121212);display:flex;align-items:center;justify-content:center;position:relative}
+.visual .card{width:62%;aspect-ratio:4/5;background:#E01E23;border-radius:14px;box-shadow:0 22px 60px rgba(0,0,0,.4);display:flex;align-items:flex-end;padding:22px}
+.visual .card span{color:#fff;font-weight:800;font-size:20px}
+.chip{position:absolute;top:34px;right:34px;background:#fff;border-radius:9999px;padding:8px 16px;font-size:13px;font-weight:700}
+@media (max-width:620px){.hero{grid-template-columns:1fr}.left{padding:44px 26px}.visual{min-height:300px;padding:40px 0}}
+@media (max-width:560px){body{padding:16px}}
+</style></head>
+<body>
+<section class="hero">
+  <div class="left">
+    <div class="kicker">CompanyStore.IO</div>
+    <h1>One store for every piece of your brand.</h1>
+    <p>Curate apparel, drinkware, and tech that looks like you — then let your whole team order in a few clicks.</p>
+    <div class="cta">
+      <a class="btn btn-red" href="#">Launch your store</a>
+      <a class="btn btn-dark" href="#">View catalog</a>
+    </div>
+  </div>
+  <div class="visual">
+    <div class="chip">New drop</div>
+    <div class="card"><span>The Field Hoodie</span></div>
+  </div>
+</section>
+</body></html>

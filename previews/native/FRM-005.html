@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;max-width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:20px;padding-right:20px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:36px 40px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:460px}
+.lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;margin-bottom:9px}
+.ta{width:100%;font-family:inherit;font-size:15px;font-weight:500;color:#121212;background:#FFF;border:1px solid #E7E7EC;border-radius:8px;padding:13px 15px;outline:none;resize:vertical;min-height:130px;transition:border-color .15s,box-shadow .15s;line-height:1.55}
+.ta::placeholder{color:#AFAFAF;font-weight:400}
+.ta:focus{border-color:#E01E23;box-shadow:0 0 0 3px rgba(224,30,35,.15)}
+.foot{display:flex;justify-content:space-between;margin-top:8px}
+.help{font-size:13px;color:#AFAFAF}
+.count{font-size:13px;color:#AFAFAF;font-weight:600}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <label class="lbl" for="f">Order notes</label>
+    <textarea id="f" class="ta">Please pack the embroidered hoodies separately from the printed tees, and include a branded thank-you card in each box.</textarea>
+    <div class="foot"><span class="help">Drag the bottom-right handle to resize.</span><span class="count">148 / 500</span></div>
+  </div>
+  <p class="caption">FRM-005 · Textarea Standard</p>
+  </div>
+</div>
+</body></html>

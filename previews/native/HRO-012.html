@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.band{background:#121212;border-radius:16px;padding:60px 48px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.kicker{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#E01E23;margin-bottom:14px}
+.band h2{font-size:34px;font-weight:800;letter-spacing:-.8px;color:#FAFAFA;margin-bottom:10px}
+.band p{font-size:16px;color:#AFAFAF;max-width:420px}
+.form{display:flex;gap:12px;min-width:420px}
+.form input{flex:1;height:52px;border-radius:9px;border:1px solid #333;background:#1c1c1c;color:#fff;padding:0 18px;font-family:inherit;font-size:15px}
+.form input::placeholder{color:#7a7a80}
+.form input:focus{outline:none;border-color:#E01E23}
+.form button{height:52px;padding:0 28px;border-radius:9px;border:0;background:#E01E23;color:#fff;font-weight:700;font-size:15px;cursor:pointer;transition:.18s;white-space:nowrap}
+.form button:hover{background:#B3171B}
+@media (max-width:620px){.band{grid-template-columns:1fr;gap:28px;padding:44px 26px}.form{min-width:0}}
+@media (max-width:560px){body{padding:16px}.band h2{font-size:28px}.form{flex-wrap:wrap}.form input{flex:1 1 100%}.form button{flex:1 1 100%}}
+</style></head>
+<body>
+<section class="band">
+  <div>
+    <div class="kicker">CompanyStore.IO Newsletter</div>
+    <h2>New drops, straight to your inbox.</h2>
+    <p>Get first access to seasonal collections, restocks, and member-only pricing.</p>
+  </div>
+  <form class="form" onsubmit="return false">
+    <input type="email" placeholder="you@company.com" aria-label="Email address">
+    <button type="submit">Subscribe</button>
+  </form>
+</section>
+</body></html>

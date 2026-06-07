@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CompanyStore.IO — Design Registry</title>
+<meta name="description" content="The approved brand UI/UX reference for CompanyStore.IO. 255 referenceable components across 15 categories and 5 themes.">
+<link href="assets/manrope/manrope.css" rel="stylesheet">
+<link href="css/brand.css" rel="stylesheet">
+<link href="css/app.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="topbar">
+  <span class="wordmark">CompanyStore<span class="dot">.</span>IO</span>
+  <span class="lockup-sep"></span>
+  <span class="lockup-sub">Design Registry</span>
+  <span class="topbar-spacer"></span>
+  <a class="topbar-link" href="prototypes.html">Theme starters &rarr;</a>
+  <span class="topbar-ver">v1.1</span>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Approved Brand System</div>
+    <h1>The <em>single source of truth</em> for building<br>on-brand CompanyStore websites.</h1>
+    <p>Every approved layout, type style, component and theme — each with its own reference code. Click any card for a live preview, or copy AI-ready context to brief an agent in seconds.</p>
+    <div class="stats-row">
+      <div class="stat"><div class="stat-n" id="statCodes">—</div><div class="stat-l">Components</div></div>
+      <div class="stat"><div class="stat-n" id="statCats">—</div><div class="stat-l">Categories</div></div>
+      <div class="stat"><div class="stat-n" id="statThemes">—</div><div class="stat-l">Themes</div></div>
+      <div class="stat"><div class="stat-n" id="statLibs">100%</div><div class="stat-l">Brand-native</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="controls">
+  <div class="controls-inner">
+    <div class="filter-row" id="catRow"><span class="filter-label">Category</span></div>
+    <div class="filter-row" id="themeRow"><span class="filter-label">Theme</span></div>
+    <div class="search-wrap">
+      <span class="search-ico">⌕</span>
+      <input type="text" class="search-box" id="searchBox" autocomplete="off"
+             placeholder="Search — &lsquo;modal&rsquo;, &lsquo;hero&rsquo;, &lsquo;ANM-001&rsquo;, &lsquo;pricing&rsquo;…">
+    </div>
+    <div class="results-info" id="resultsInfo">Loading…</div>
+  </div>
+</section>
+
+<main class="grid" id="grid"></main>
+<div class="no-results" id="noResults"><h3>No matches</h3><p>Try a different search or clear the filters.</p></div>
+
+<div class="modal-overlay" id="modalOverlay"><div id="modalRoot"></div></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

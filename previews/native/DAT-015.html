@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding:32px 28px;gap:28px;flex-direction:column;width:100%;max-width:360px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:40px 56px;box-shadow:0 6px 22px rgba(18,18,18,.09);text-align:center;display:flex;flex-wrap:wrap;justify-content:center;gap:56px}
+.metric .n{font-size:clamp(40px,11vw,56px);font-weight:800;letter-spacing:-2px;color:#E01E23;line-height:1;font-variant-numeric:tabular-nums}
+.metric .l{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;margin-top:10px}
+.metric .n.dark{color:#121212}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <div class="metric"><div class="n" id="a">0</div><div class="l">Units shipped</div></div>
+    <div class="metric"><div class="n dark" id="b">0</div><div class="l">Brands served</div></div>
+  </div>
+  <p class="caption">DAT-015 · Animated Counter</p>
+  </div>
+</div>
+<script>
+function run(id,target,suffix){var el=document.getElementById(id),cur=0;function step(){cur+=Math.ceil(target/60);if(cur>=target)cur=target;el.textContent=cur.toLocaleString()+(suffix||'');if(cur<target)requestAnimationFrame(step);}step();}
+function go(){run('a',2400000,'');run('b',1840,'+');}
+go();setInterval(go,4000);
+</script>
+</body></html>

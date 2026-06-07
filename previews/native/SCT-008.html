@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{min-height:100vh;display:flex;align-items:center;justify-content:center}
+.sec{background:#121212;color:#fff;border-radius:18px;padding:50px 44px;max-width:900px;width:100%;text-align:center}
+.kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#E01E23}
+.sec h2{font-size:32px;font-weight:800;letter-spacing:-.7px;margin:10px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stat{position:relative}
+.stat:not(:last-child)::after{content:"";position:absolute;right:-12px;top:10%;height:80%;width:1px;background:rgba(255,255,255,.12)}
+.num{font-size:46px;font-weight:800;letter-spacing:-2px;color:#E01E23;line-height:1}
+.lbl{font-size:13px;color:#AFAFAF;margin-top:8px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr);gap:30px 24px}.stat::after{display:none}}
+</style></head>
+<body>
+<div class="stage">
+  <section class="sec">
+    <span class="kicker">By the numbers</span>
+    <h2>Trusted at scale</h2>
+    <div class="grid">
+      <div class="stat"><div class="num">2.4M+</div><div class="lbl">Orders shipped</div></div>
+      <div class="stat"><div class="num">64</div><div class="lbl">Countries served</div></div>
+      <div class="stat"><div class="num">98%</div><div class="lbl">On-time delivery</div></div>
+      <div class="stat"><div class="num">1,200+</div><div class="lbl">Brands onboard</div></div>
+    </div>
+  </section>
+</div>
+</body></html>

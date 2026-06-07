@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;display:flex;flex-direction:column;align-items:center}
+.card{max-width:100%}
+@media (max-width:560px){body{padding:16px}.card{padding-left:24px;padding-right:24px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:36px 40px;box-shadow:0 6px 22px rgba(18,18,18,.09)}
+.lbl{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;margin-bottom:18px}
+.set{display:flex;flex-wrap:wrap;gap:10px;max-width:420px}
+.pill{font-size:13px;font-weight:700;padding:6px 15px;border-radius:9999px}
+.solid{background:#E01E23;color:#FFF}
+.tint{background:#FDF2F2;color:#E01E23}
+.dark{background:#121212;color:#FFF}
+.line{background:#FFF;color:#5A5A60;border:1px solid #E7E7EC}
+.green{background:#E6F4EC;color:#1E9E5A}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <div class="lbl">Pill badges</div>
+    <div class="set">
+      <span class="pill solid">New</span>
+      <span class="pill tint">Bestseller</span>
+      <span class="pill dark">Premium</span>
+      <span class="pill green">In stock</span>
+      <span class="pill line">Eco</span>
+      <span class="pill solid">-25%</span>
+      <span class="pill line">Apparel</span>
+      <span class="pill tint">Limited</span>
+      <span class="pill dark">Pro</span>
+    </div>
+  </div>
+  <p class="caption">DAT-011 · Badge Pill</p>
+  </div>
+</div>
+</body></html>

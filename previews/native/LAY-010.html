@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.schem{background:#fff;border:1px solid #E7E7EC;border-radius:16px;padding:32px}
+.head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:24px}
+.head h3{font-size:20px;font-weight:800;letter-spacing:-.3px}
+.head .meta{font-size:12px;font-weight:600;color:#AFAFAF;font-family:ui-monospace,monospace}
+.stage{background:#FAFAFA;border:1px dashed #E7E7EC;border-radius:12px;padding:40px;display:flex;flex-direction:column;align-items:center;gap:16px}
+.eyebrow{width:120px;height:16px;border-radius:9999px;background:#E01E23}
+.h1{width:70%;height:34px;border-radius:6px;background:#121212}
+.h1.sm{width:52%;height:34px}
+.sub{width:46%;height:14px;border-radius:6px;background:#ECECF0}
+.sub.b{width:38%}
+.btns{display:flex;gap:12px;margin-top:8px;flex-wrap:wrap;justify-content:center}
+.btns span{width:118px;height:42px;border-radius:9px}
+.btns span:nth-child(1){background:#E01E23}
+.btns span:nth-child(2){background:#fff;border:1px solid #E7E7EC}
+.note{margin-top:22px;text-align:center;font-size:12px;font-weight:600;color:#AFAFAF}
+@media (max-width:560px){body{padding:16px}.schem{padding:22px}.stage{padding:28px 18px}.h1,.h1.sm{width:90%}.sub{width:70%}.sub.b{width:58%}}
+</style></head>
+<body>
+<div class="schem">
+  <div class="head"><h3>Centered Hero</h3><span class="meta">stacked · text-align: center</span></div>
+  <div class="stage">
+    <div class="eyebrow"></div>
+    <div class="h1"></div>
+    <div class="h1 sm"></div>
+    <div class="sub"></div>
+    <div class="sub b"></div>
+    <div class="btns"><span></span><span></span></div>
+  </div>
+  <div class="note">Eyebrow → headline → subtext → CTA pair, centered &amp; stacked</div>
+</div>
+</body></html>

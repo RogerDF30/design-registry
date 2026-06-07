@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{min-height:100vh;display:flex;align-items:center;justify-content:center}
+.card{background:#fff;border:1px solid #E7E7EC;border-radius:14px;box-shadow:0 6px 22px rgba(18,18,18,.09);padding:30px;max-width:280px;text-align:center}
+.ring{position:relative;width:160px;height:160px;margin:0 auto 18px}
+.ring svg{transform:rotate(-90deg)}
+.ring .track{stroke:#ECECF0}
+.ring .prog{stroke:#E01E23;stroke-linecap:round;stroke-dasharray:440;stroke-dashoffset:440;animation:fill 1.6s ease-out forwards}
+@keyframes fill{to{stroke-dashoffset:110}}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.val{font-size:38px;font-weight:800;letter-spacing:-1.5px;color:#121212}
+.unit{font-size:13px;color:#AFAFAF;font-weight:600}
+.cap{font-size:13px;color:#5A5A60}
+.cap b{color:#121212}
+</style></head>
+<body>
+<div class="stage">
+  <article class="card">
+    <div class="ring">
+      <svg width="160" height="160" viewBox="0 0 160 160">
+        <circle class="track" cx="80" cy="80" r="70" fill="none" stroke-width="14"/>
+        <circle class="prog" cx="80" cy="80" r="70" fill="none" stroke-width="14"/>
+      </svg>
+      <div class="center"><span class="val">75%</span><span class="unit">on time</span></div>
+    </div>
+    <p class="cap"><b>On-time delivery</b> across all 64 fulfillment regions this month.</p>
+  </article>
+</div>
+</body></html>

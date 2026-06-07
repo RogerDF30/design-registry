@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.tag{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;margin-bottom:16px;display:block}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:130px;gap:14px;width:100%;max-width:720px}
+@media (max-width:560px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .red{grid-column:span 2}
+  .span2{grid-row:span 1}
+}
+.tile{border-radius:12px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 1px 2px rgba(18,18,18,.05)}
+.tile .lbl{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;opacity:.8}
+.tile .val{font-size:32px;font-weight:800;line-height:1}
+.tile .sub{font-size:12px;opacity:.7}
+.red{background:#E01E23;color:#fff;grid-column:span 2}
+.dark{background:#121212;color:#FAFAFA}
+.light{background:#fff;color:#121212;border:1px solid #E7E7EC}
+.light .lbl{color:#5A5A60}
+.span2{grid-row:span 2}
+.ic{align-self:flex-start;opacity:.9}
+</style></head>
+<body>
+<span class="tag">MET-001 · Dashboard Tile Grid</span>
+<div class="grid">
+  <div class="tile red">
+    <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg></span>
+    <div><div class="val">$48.2k</div><div class="sub">Revenue this month</div></div>
+  </div>
+  <div class="tile dark">
+    <span class="lbl">Orders</span>
+    <div class="val">1,284</div>
+  </div>
+  <div class="tile light">
+    <span class="lbl">Avg. cart</span>
+    <div class="val">$37</div>
+  </div>
+  <div class="tile light span2">
+    <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E01E23" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
+    <div><div class="val">926</div><div class="sub">New customers</div></div>
+  </div>
+  <div class="tile dark">
+    <span class="lbl">Conversion</span>
+    <div class="val">4.8%</div>
+  </div>
+  <div class="tile red">
+    <span class="lbl">Low stock</span>
+    <div class="val">7</div>
+  </div>
+  <div class="tile light">
+    <span class="lbl">Returns</span>
+    <div class="val">1.2%</div>
+  </div>
+</div>
+</body></html>

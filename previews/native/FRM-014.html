@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="../../assets/manrope/manrope.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#FAFAFA;color:#121212;padding:28px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.stage{display:flex;min-height:60vh;align-items:center;justify-content:center}
+.stage>div{width:100%;max-width:100%;display:flex;flex-direction:column;align-items:center}
+@media (max-width:560px){body{padding:16px}.card{padding-left:20px;padding-right:20px}}
+.card{background:#FFF;border:1px solid #E7E7EC;border-radius:16px;padding:36px 40px;box-shadow:0 6px 22px rgba(18,18,18,.09);width:100%;max-width:460px}
+.lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#5A5A60;margin-bottom:12px}
+.bar{display:flex;align-items:center;gap:0;border:1px solid #E7E7EC;border-radius:8px;overflow:hidden}
+.btn{font-family:inherit;font-weight:700;font-size:14px;color:#FFF;background:#121212;border:none;padding:13px 20px;cursor:pointer;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.btn svg{width:16px;height:16px}
+.btn:hover{background:#000}
+.name{flex:1;padding:0 16px;font-size:14px;color:#121212;font-weight:600;display:flex;align-items:center;gap:9px}
+.name svg{width:16px;height:16px;color:#E01E23}
+.name span{color:#AFAFAF;font-weight:400;margin-left:auto}
+.help{margin-top:9px;font-size:13px;color:#AFAFAF}
+.caption{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#AFAFAF;text-align:center}
+</style></head>
+<body>
+<div class="stage">
+  <div>
+  <div class="card">
+    <span class="lbl">Logo file</span>
+    <div class="bar">
+      <button class="btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>Browse</button>
+      <div class="name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>northwind-logo.eps <span>1.4 MB</span></div>
+    </div>
+    <p class="help">One vector file per upload. We'll proof before production.</p>
+  </div>
+  <p class="caption">FRM-014 · File Upload Button</p>
+  </div>
+</div>
+</body></html>
